@@ -7,19 +7,19 @@ from collections import defaultdict
 # from scipy import stats
 import numpy as np
 # from sklearn.cluster import KMeans
-# from collections import Counter
-# from scipy.stats import ttest_ind
-# from scipy import stats
-# from scipy.stats import shapiro, pearsonr, spearmanr
+from collections import Counter
+from scipy.stats import ttest_ind
+from scipy import stats
+from scipy.stats import shapiro, pearsonr, spearmanr
 # from transformers import BertModel, BertTokenizer, BertForSequenceClassification
 # from torch.utils.data import Dataset, DataLoader
 # from sklearn.model_selection import train_test_split
 # from sklearn.preprocessing import LabelEncoder
 import re
-# from statsmodels.multivariate.manova import MANOVA
-# import statsmodels.api as sm
-# from statsmodels.formula.api import ols
-# from statsmodels.stats.multitest import multipletests
+from statsmodels.multivariate.manova import MANOVA
+import statsmodels.api as sm
+from statsmodels.formula.api import ols
+from statsmodels.stats.multitest import multipletests
 
 def count_quality_per_participant(file_path):
     """
@@ -821,7 +821,7 @@ def perform_manova(data_path):
     data = pd.read_csv(data_path)
 
     # Load the excluded participants data
-    excluded_data = pd.read_csv('excludedParticipants.csv')
+    excluded_data = pd.read_csv('Data/preprocessing_data/ratings/excludedParticipants.csv')
 
     data = data[~data[['Participant', 'Method']].apply(tuple, axis=1).isin(excluded_data[['Participant', 'Method']].apply(tuple, axis=1))]
 
@@ -831,8 +831,15 @@ def perform_manova(data_path):
     data['Quality'] = data['Quality'].astype('category')
     data['Method'] = data['Method'].astype('category')
 
+    print("Number of rows after exclusions:", len(data))
+    if len(data) == 0:
+        raise ValueError("No data left after excluding participants.")
+    print(data.columns)
     # Dynamically select columns starting with 'AttentionSwitch_'
-    dependent_vars = [col for col in data.columns if col.startswith('AttentionSwitch_')]
+    #dependent_vars = [col for col in data.columns if col.startswith('AttentionSwitch_')]
+    categories = "functiondeclaration_FD,conditional_statement_FD,parameter_FD,variable_declaration_FD,loop_FD,argument_FD,functioncall_FD,externallydefinedvariableorfunction_FD,conditionalblock_FD,return_FD,exceptionhandling_FD,comment_FD,externalclass_FD,variable_FD,assignment_FD,literal_FD,operator_FD,operation_FD"
+    dependent_vars = [col for col in data.columns if col.endswith('_FC') or col.endswith('_FD') or col.startswith('AttentionSwitch_')]
+    print(dependent_vars)
 
     # Define independent variables (Quality, YearsCoding, JavaExperience)
     independent_vars = ['Quality']
@@ -841,11 +848,15 @@ def perform_manova(data_path):
     dependent_data = data[dependent_vars]
     independent_data = data[independent_vars]
 
+    print (dependent_data)
+    data[dependent_vars] = data[dependent_vars].fillna(0)
     # Add a constant for the intercept term
     independent_data = sm.add_constant(independent_data)
 
     # Create the formula for the MANOVA
     formula = ' + '.join(dependent_vars) + ' ~ ' + ' + '.join(independent_vars)
+
+    print("MANOVA formula:", formula)
 
     # Fit the MANOVA model
     manova_model = MANOVA.from_formula(formula, data=data)
@@ -866,15 +877,20 @@ def post_hoc_ttest(file, correction_method="bonferroni"):
     Returns:
         pd.DataFrame: Results with p-values before and after correction.
     """
+    pd.set_option('display.max_columns', None)  # Show all columns
+    pd.set_option('display.width', 200)         # Set display width
+    pd.set_option('display.float_format', '{:.6f}'.format)  # Show floats with 6 decimals
     data = pd.read_csv(file)
     # Load the excluded participants data
-    excluded_data = pd.read_csv('excludedParticipants.csv')
+    excluded_data = pd.read_csv('Data/preprocessing_data/ratings/excludedParticipants.csv')
 
     # Drop rows from the main dataset that are in the excluded participants list
     data = data[~data[['Participant', 'Method']].apply(tuple, axis=1).isin(excluded_data[['Participant', 'Method']].apply(tuple, axis=1))]
 
     # Dependent variables: All AttentionSwitch variables
-    dependent_vars = [col for col in data.columns if col.startswith('AttentionSwitch')]
+    # dependent_vars = [col for col in data.columns if col.startswith('AttentionSwitch')]
+    dependent_vars = [col for col in data.columns if col.endswith('_FC') or col.startswith('AttentionSwitch') ]
+
     independent_var = "Quality"
     
     ttest_results = []
@@ -888,7 +904,7 @@ def post_hoc_ttest(file, correction_method="bonferroni"):
         if low_quality_data.var() == 0 or high_quality_data.var() == 0:
             print(f"Warning: {var} has zero variance in one or both groups. Skipping normality test.")
             # Perform Mann-Whitney U test directly
-            u_statistic, p_value = stats.mannwhitne(low_quality_data, high_quality_data, alternative="two-sided")
+            u_statistic, p_value = stats.mannwhitneyu(low_quality_data, high_quality_data, alternative="two-sided")
             t_statistic = u_statistic  # Use U-statistic in the result for consistency
             shapiro_results = {"Low Quality P-Value": None, "High Quality P-Value": None}
             levene_p_value = None
@@ -910,7 +926,7 @@ def post_hoc_ttest(file, correction_method="bonferroni"):
                 t_statistic, p_value = stats.ttest_ind(low_quality_data, high_quality_data, equal_var=False)
             else:
                 # Perform Mann-Whitney U test if data is not normal
-                u_statistic, p_value = stats.mannwhitne(low_quality_data, high_quality_data, alternative="two-sided")
+                u_statistic, p_value = stats.mannwhitneyu(low_quality_data, high_quality_data, alternative="two-sided")
                 t_statistic = u_statistic  # Use U-statistic in the result for consistency
             
             shapiro_results = {"Low Quality P-Value": low_shapiro_p, "High Quality P-Value": high_shapiro_p}
@@ -1968,8 +1984,15 @@ if __name__ == '__main__':
     # mapGazeDatatoCategory()
     # getAttentionSwitchCategory()
     # aggregate_attention_switches('attentionSwitchesCategoryRevised.csv')
-    # perform_manova('attentionSwitchesCategoryRevised.csv')
-    # post_hoc_ttest('attentionSwitchesCategoryRevised.csv')
+    perform_manova('Data/preprocessing_data/attention_switches/attentionSwitchesCategoryRevised.csv')
+    post_hoc_ttest('Data/preprocessing_data/attention_switches/attentionSwitchesCategoryRevised.csv')
+
+    perform_manova('Data/preprocessing_data/fixation/FixationCount.csv')
+    post_hoc_ttest('Data/preprocessing_data/fixation/FixationCount.csv')
+
+    # perform_manova('Data/preprocessing_data/fixation/FixationDuration.csv')
+    # post_hoc_ttest('Data/preprocessing_data/fixation/FixationDuration.csv')
+
 
     # t_test_category_update('attentionSwitchesCategory.csv')
 
@@ -2007,4 +2030,4 @@ if __name__ == '__main__':
     
 
     #getAttentionSwitch()
-    assign_expertise("Data/preprocessing_data/participantData/NStudy.csv", "Data/preprocessing_data/participantData/Task_Data_V.csv")
+    # assign_expertise("Data/preprocessing_data/participantData/NStudy.csv", "Data/preprocessing_data/participantData/Task_Data_V.csv")
