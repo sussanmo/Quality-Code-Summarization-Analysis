@@ -864,91 +864,96 @@ def perform_manova(data_path):
 
     # Print the summary of the MANOVA results
     print(result.summary())
-
 def post_hoc_ttest(file, correction_method="bonferroni"):
     """
-    Perform post-hoc t-tests for each dependent variable, check for normality first, 
+    Perform post-hoc t-tests (or Mann-Whitney if non-normal),
+    check for normality, compute group means, 
     and apply multiple comparisons correction.
 
     Parameters:
         file (str): The dataset containing the variables.
-        correction_method (str): Method for multiple comparisons correction ("bonferroni" or "fdr_bh").
-    
+        correction_method (str): Multiple comparisons correction method ("bonferroni" or "fdr_bh").
+
     Returns:
-        pd.DataFrame: Results with p-values before and after correction.
+        pd.DataFrame: Results with test statistics, Shapiro p-values, means, and corrected p-values.
     """
-    pd.set_option('display.max_columns', None)  # Show all columns
-    pd.set_option('display.width', 200)         # Set display width
-    pd.set_option('display.float_format', '{:.6f}'.format)  # Show floats with 6 decimals
+    pd.set_option('display.max_columns', None)
+    pd.set_option('display.width', 200)
+    pd.set_option('display.float_format', '{:.6f}'.format)
+
+    # Load data
     data = pd.read_csv(file)
-    # Load the excluded participants data
     excluded_data = pd.read_csv('Data/preprocessing_data/ratings/excludedParticipants.csv')
+    data = data[~data[['Participant', 'Method']].apply(tuple, axis=1).isin(
+        excluded_data[['Participant', 'Method']].apply(tuple, axis=1))]
 
-    # Drop rows from the main dataset that are in the excluded participants list
-    data = data[~data[['Participant', 'Method']].apply(tuple, axis=1).isin(excluded_data[['Participant', 'Method']].apply(tuple, axis=1))]
-
-    # Dependent variables: All AttentionSwitch variables
-    # dependent_vars = [col for col in data.columns if col.startswith('AttentionSwitch')]
-    dependent_vars = [col for col in data.columns if col.endswith('_FC') or col.startswith('AttentionSwitch') ]
+    # Dependent variables: FC, FD, or AttentionSwitch
+    dependent_vars = [
+        col for col in data.columns
+        if col.endswith('_FC') or col.endswith('_FD') or col.startswith('AttentionSwitch')
+    ]
 
     independent_var = "Quality"
-    
     ttest_results = []
 
     for var in dependent_vars:
-        # Split data into low and high quality groups
+        # Split into low/high groups
         low_quality_data = data[data[independent_var] == 0][var].dropna()
         high_quality_data = data[data[independent_var] == 1][var].dropna()
 
-        # Check for zero variance in both groups
+        # Calculate group means
+        low_mean = low_quality_data.mean()
+        low_std = low_quality_data.std()
+        high_mean = high_quality_data.mean()
+        high_std = high_quality_data.std()
+
+
         if low_quality_data.var() == 0 or high_quality_data.var() == 0:
-            print(f"Warning: {var} has zero variance in one or both groups. Skipping normality test.")
-            # Perform Mann-Whitney U test directly
+            print(f"Warning: {var} has zero variance. Using Mann-Whitney U test.")
             u_statistic, p_value = stats.mannwhitneyu(low_quality_data, high_quality_data, alternative="two-sided")
-            t_statistic = u_statistic  # Use U-statistic in the result for consistency
+            t_statistic = u_statistic
             shapiro_results = {"Low Quality P-Value": None, "High Quality P-Value": None}
             levene_p_value = None
         else:
-            # Test for normality using Shapiro-Wilk test
-            low_shapiro_stat, low_shapiro_p = stats.shapiro(low_quality_data)
-            high_shapiro_stat, high_shapiro_p = stats.shapiro(high_quality_data)
-            print(f"{var} - Shapiro-Wilk Test: Low Quality P={low_shapiro_p}, High Quality P={high_shapiro_p}")
+            # Shapiro–Wilk normality
+            _, low_shapiro_p = stats.shapiro(low_quality_data)
+            _, high_shapiro_p = stats.shapiro(high_quality_data)
             low_quality_normal = low_shapiro_p > 0.05
             high_quality_normal = high_shapiro_p > 0.05
 
-            # Test for equal variance using Levene's test
-            levene_stat, levene_p_value = stats.levene(low_quality_data, high_quality_data)
-            print(f"{var} - Levene's Test P-Value: {levene_p_value}")
+            # Levene test
+            _, levene_p_value = stats.levene(low_quality_data, high_quality_data)
 
-            # Perform t-test or Mann-Whitney U test based on normality
+            # Decide test
             if low_quality_normal and high_quality_normal:
-                # Perform Welch's t-test (because it handles unequal variances)
                 t_statistic, p_value = stats.ttest_ind(low_quality_data, high_quality_data, equal_var=False)
             else:
-                # Perform Mann-Whitney U test if data is not normal
                 u_statistic, p_value = stats.mannwhitneyu(low_quality_data, high_quality_data, alternative="two-sided")
-                t_statistic = u_statistic  # Use U-statistic in the result for consistency
-            
+                t_statistic = u_statistic
+
             shapiro_results = {"Low Quality P-Value": low_shapiro_p, "High Quality P-Value": high_shapiro_p}
 
-        # Append results for this variable
         ttest_results.append({
             "Variable": var,
-            "T-Statistic": t_statistic,
+            "Low Mean": low_mean,
+            "Low std": low_std,
+            "High Mean": high_mean,
+            "High std": high_std,
+            "T-Statistic/U": t_statistic,
             "P-Value": p_value,
             "Levene P-Value": levene_p_value,
             "Low Quality Shapiro P-Value": shapiro_results["Low Quality P-Value"],
-            "High Quality Shapiro P-Value": shapiro_results["High Quality P-Value"]
+            "High Quality Shapiro P-Value": shapiro_results["High Quality P-Value"],
         })
 
-    # Convert results to DataFrame
+    # Build results DataFrame
     results_df = pd.DataFrame(ttest_results)
-    
-    # Apply multiple comparisons correction
+
+    # Multiple comparisons correction
     corrected = multipletests(results_df["P-Value"], method=correction_method)
     results_df["Corrected P-Value"] = corrected[1]
     results_df["Significant"] = corrected[0]
-    
+
     print(results_df)
     return results_df
 
@@ -1729,13 +1734,57 @@ def maxCategories(parentdir):
     return (methodList)
     
 
-
 def basicStatsAttention(aoiType):
+    excludedParticipants = pd.read_csv('Data/preprocessing_data/ratings/excludedParticipants.csv')
+    data = pd.read_csv('Data/preprocessing_data/attention_switches/attentionSwitches1.csv')
+
+    # Drop rows that are in the exclude_data list
+    data = data[~data[['Participant', 'Method']].apply(tuple, axis=1).isin(
+        excludedParticipants[['Participant', 'Method']].apply(tuple, axis=1)
+    )]
+
+    # Filter data based on quality
+    lq_data = data[data['Quality'] == 1][aoiType].dropna()
+    hq_data = data[data['Quality'] == 0][aoiType].dropna()
+
+    print("==============================================")
+    print(f"AOI Type: {aoiType}")
+    print(f"Total samples: {len(data)}")
+    print(f"Low Quality (N={len(lq_data)}) | High Quality (N={len(hq_data)})")
+    print("----------------------------------------------")
+
+    # Means and SD
+    lq_mean, lq_std = lq_data.mean(), lq_data.std()
+    hq_mean, hq_std = hq_data.mean(), hq_data.std()
+    print(f"Low Quality  Mean={lq_mean:.3f}, SD={lq_std:.3f}")
+    print(f"High Quality Mean={hq_mean:.3f}, SD={hq_std:.3f}")
+
+    # Normality tests
+    lq_shapiro_stat, lq_shapiro_p = stats.shapiro(lq_data)
+    hq_shapiro_stat, hq_shapiro_p = stats.shapiro(hq_data)
+    print("\nNormality Tests (Shapiro-Wilk):")
+    print(f" Low  -> Stat={lq_shapiro_stat:.3f}, P={lq_shapiro_p:.4f}")
+    print(f" High -> Stat={hq_shapiro_stat:.3f}, P={hq_shapiro_p:.4f}")
+
+    # Equal variance
+    levene_stat, levene_p = stats.levene(lq_data, hq_data)
+    print(f"\nLevene's Test for Equal Variance: Stat={levene_stat:.3f}, P={levene_p:.4f}")
+
+    # Non-parametric
+    u_statistic, p_value_mannwhitney = stats.mannwhitneyu(lq_data, hq_data, alternative='two-sided')
+    print(f"\nMann-Whitney U Test: U={u_statistic:.3f}, P={p_value_mannwhitney:.4f}")
+
+    # Parametric (Welch's t-test from stats)
+    t_statistic, p_value = stats.ttest_ind(lq_data, hq_data, equal_var=False)
+    print(f"T-Test (Welch’s): t={t_statistic:.3f}, P={p_value:.4f}")
+    print("==============================================")
+
+def basicStatsAttention_old(aoiType):
     #open file
-    excludedParticipants = pd.read_csv('excludedParticipants.csv')
+    excludedParticipants = pd.read_csv('Data/preprocessing_data/ratings/excludedParticipants.csv')
     # print(excludedParticipants.head())  # Print the first few rows to check the column name
 
-    data = pd.read_csv('/Users/--/Desktop/midprep/attentionSwitches1.csv')
+    data = pd.read_csv('Data/preprocessing_data/attention_switches/attentionSwitches1.csv')
    # print(data)
     # Drop rows that are in the exclude_data list
     data = data[~data[['Participant', 'Method']].apply(tuple, axis=1).isin(excludedParticipants[['Participant', 'Method']].apply(tuple, axis=1))]
@@ -1767,7 +1816,7 @@ def basicStatsAttention(aoiType):
     levene_stat, levene_p = stats.levene(lq_data, hq_data)
     print(f"\nLevene's Test for Equal Variance: Stat={levene_stat}, P-value={levene_p}")
 
-    u_statistic, p_value_mannwhitney = stats.mannwhitne(lq_data, hq_data, alternative='two-sided')
+    u_statistic, p_value_mannwhitney = stats.mannwhitneyu(lq_data, hq_data, alternative='two-sided')
     print(f"Mann-Whitney U Test: U-statistic={u_statistic}, P-value={p_value_mannwhitney}")
 
     t_statistic, p_value = stats.ttest_ind_from_stats(lq_mean_largeAOI, lq_std_largeAOI, 202, hq_mean_largeAOI, hq_std_largeAOI, 227)
@@ -1940,94 +1989,94 @@ def check_participant_method_in_files(exclude_file, parentdir):
 #method to find common categories
 if __name__ == '__main__':
      
-    # methodList = []
+    methodList = []
     
-    # # 3 Fetches fixation count and duration per summary & creates files: FixationCount/FixationDuration
-    # getCategoriesMetrics(maxCategories('/Users/--/Desktop/Research/Lab/abstract_fixation_duration_writing'),'/Users/--/Desktop/Research/Lab/abstract_fixation_duration_writing')
-    # aggregate_fixation_data('/Users/--/Desktop/Quality-Code-Summarization-Analysis/Data/fixation_duration_writing','fixationduration_tokens.csv')
-    # aggregate_fixation_data_with_quality(
-    # '/Users/--/Desktop/Quality-Code-Summarization-Analysis/Data/fixation_duration_writing', 
-    # 'data.csv', 
-    # 'fixationduration_tokens.csv'
-    # )   
-    # aggregate_fixation_data_with_quality(
-    # '/Users/--/Desktop/Quality-Code-Summarization-Analysis/Data/fixation_counts_writing', 
-    # 'data.csv', 
-    # 'fixationcount_tokens.csv'
-    # )
+    # 3 Fetches fixation count and duration per summary & creates files: FixationCount/FixationDuration
+    getCategoriesMetrics(maxCategories('/Users/--/Desktop/Research/Lab/abstract_fixation_duration_writing'),'/Users/--/Desktop/Research/Lab/abstract_fixation_duration_writing')
+    aggregate_fixation_data('/Users/--/Desktop/Quality-Code-Summarization-Analysis/Data/fixation_duration_writing','fixationduration_tokens.csv')
+    aggregate_fixation_data_with_quality(
+    '/Users/--/Desktop/Quality-Code-Summarization-Analysis/Data/fixation_duration_writing', 
+    'data.csv', 
+    'fixationduration_tokens.csv'
+    )   
+    aggregate_fixation_data_with_quality(
+    '/Users/--/Desktop/Quality-Code-Summarization-Analysis/Data/fixation_counts_writing', 
+    'data.csv', 
+    'fixationcount_tokens.csv'
+    )
     
-    # run_statistical_tests('fixationcount_tokens.csv', 'Fixation_Duration')
-    # run_statistical_tests('fixationduration_tokens.csv', 'Fixation_Duration')
+    run_statistical_tests('fixationcount_tokens.csv', 'Fixation_Duration')
+    run_statistical_tests('fixationduration_tokens.csv', 'Fixation_Duration')
 
-    # # 4. peforms basic stats report (mean, std) for count/duration 
-    # # currently low: 202 and high: 227 = 429 
+    # 4. peforms basic stats report (mean, std) for count/duration 
+    # currently low: 202 and high: 227 = 429 
     
-    # basicStatsRevised('finalData.csv', '/Users/--/Desktop/midprep/abstract_fixation_duration_writing', 'avgFixationDuration')
-    # basicStatsRevised('finalData.csv', '/Users/--/Desktop/midprep/abstract_fixaction_counts_writing', 'avgFixationCounts')
+    basicStatsRevised('finalData.csv', '/Users/--/Desktop/midprep/abstract_fixation_duration_writing', 'avgFixationDuration')
+    basicStatsRevised('finalData.csv', '/Users/--/Desktop/midprep/abstract_fixaction_counts_writing', 'avgFixationCounts')
 
-    # basicStatsRevised('highQualityRatings.csv','/Users/--/Desktop/midprep/abstract_fixaction_counts_writing', 'avgFixationCount')
+    basicStatsRevised('highQualityRatings.csv','/Users/--/Desktop/midprep/abstract_fixaction_counts_writing', 'avgFixationCount')
 
-    # basicStatsRevised('lowQualityRatings.csv','/Users/--/Desktop/Research/Lab/abstract_fixation_duration_writing', 'avgFixationDuration')
-    # basicStatsRevised('highQualityRatings.csv','/Users/--/Desktop/Research/Lab/abstract_fixation_duration_writing', 'avgFixationDuration')
+    basicStatsRevised('lowQualityRatings.csv','/Users/--/Desktop/Research/Lab/abstract_fixation_duration_writing', 'avgFixationDuration')
+    basicStatsRevised('highQualityRatings.csv','/Users/--/Desktop/Research/Lab/abstract_fixation_duration_writing', 'avgFixationDuration')
 
     
 
-    # # 6. fethes attention switch of large AOI (summary v. code) & creates file attentionSwitch
-    # getAttentionSwitch()
+    # 6. fethes attention switch of large AOI (summary v. code) & creates file attentionSwitch
+    getAttentionSwitch()
 
     # # 7. basic stats of attention switch -> avg/std of large aoi & small aoi
-    # basicStatsAttention('AttentionSwitch_Token')
-    # basicStatsAttention('AttentionSwitch_CodetoSummary')
+    basicStatsAttention('AttentionSwitch_Token')
+    basicStatsAttention('AttentionSwitch_CodetoSummary')
 
-    # # 9 attention switch for categories 
-    # readCategoryMap()
-    # mapGazeDatatoCategory()
-    # getAttentionSwitchCategory()
-    # aggregate_attention_switches('attentionSwitchesCategoryRevised.csv')
+    # 9 attention switch for categories 
+    readCategoryMap()
+    mapGazeDatatoCategory()
+    getAttentionSwitchCategory()
+    aggregate_attention_switches('attentionSwitchesCategoryRevised.csv')
     perform_manova('Data/preprocessing_data/attention_switches/attentionSwitchesCategoryRevised.csv')
     post_hoc_ttest('Data/preprocessing_data/attention_switches/attentionSwitchesCategoryRevised.csv')
 
     perform_manova('Data/preprocessing_data/fixation/FixationCount.csv')
     post_hoc_ttest('Data/preprocessing_data/fixation/FixationCount.csv')
 
-    # perform_manova('Data/preprocessing_data/fixation/FixationDuration.csv')
-    # post_hoc_ttest('Data/preprocessing_data/fixation/FixationDuration.csv')
+    perform_manova('Data/preprocessing_data/fixation/FixationDuration.csv')
+    post_hoc_ttest('Data/preprocessing_data/fixation/FixationDuration.csv')
 
 
-    # t_test_category_update('attentionSwitchesCategory.csv')
+    t_test_category_update('attentionSwitchesCategory.csv')
 
-    # # 10. Correlation between expertise and quality summary 
-    # assign_expertise("NStudy.csv", "Task_Data_V.csv")
-    # participants_distribution()
-    # compare_and_correlate_experience()
+    # 10. Correlation between expertise and quality summary 
+    assign_expertise("NStudy.csv", "Task_Data_V.csv")
+    participants_distribution()
+    compare_and_correlate_experience()
 
-    # test_normality_shapiro()
-    # run_correlation_update()
+    test_normality_shapiro()
+    run_correlation_update()
 
-    # # PREDICTIVE MODEL: 
-    # # 11. Assign scan path to participant
-    # scanpath_processing()
-    # preprocess_scanpath() #helper function for individual gaze_data files
-    # # 12. Map features: fixation duration, fixation count, attention switches to scan path
-    # # Map attention switches for semantic categories without grouping categories
-    # map_attentionswitches()
+    # PREDICTIVE MODEL: 
+    # 11. Assign scan path to participant
+    scanpath_processing()
+    preprocess_scanpath() #helper function for individual gaze_data files
+    # 12. Map features: fixation duration, fixation count, attention switches to scan path
+    # Map attention switches for semantic categories without grouping categories
+    map_attentionswitches()
 
-    # # 13 Map raw method token: semantic category: fixation duration: 
-    # # Create method token non-aggregated scan path: 
-    # scanpath_processing()
+    # 13 Map raw method token: semantic category: fixation duration: 
+    # Create method token non-aggregated scan path: 
+    scanpath_processing()
 
-    # map_columns_to_new_directories('Data/raw_data/annotated_gaze','Data/raw_data/new_annotated_gaze')
-    # model_token_map('final_mappings.pkl', 'scan_paths_nonaggregate_fixDuration_new.pkl')
+    map_columns_to_new_directories('Data/raw_data/annotated_gaze','Data/raw_data/new_annotated_gaze')
+    model_token_map('final_mappings.pkl', 'scan_paths_nonaggregate_fixDuration_new.pkl')
 
 
-    # # excluding data to make sure all stats match: get_null_entries_dynamic
-    # get_null_entries_dynamic('attentionSwitchesCategory.csv')
-    # check_files_in_directory('excludedParticipants.csv', 'Data/raw_data/abstract_fixation_duration_writing')
+    # excluding data to make sure all stats match: get_null_entries_dynamic
+    get_null_entries_dynamic('attentionSwitchesCategory.csv')
+    check_files_in_directory('excludedParticipants.csv', 'Data/raw_data/abstract_fixation_duration_writing')
     
-    # check_participant_method_in_files('midprep/neutralQualityRatings.csv', 'Data/raw_data/abstract_fixation_duration_writing')
-    # # check distribution of low and high quality in data: 
-    # count_quality_per_participant('finalData.csv')
+    check_participant_method_in_files('midprep/neutralQualityRatings.csv', 'Data/raw_data/abstract_fixation_duration_writing')
+    # check distribution of low and high quality in data: 
+    count_quality_per_participant('finalData.csv')
     
 
-    #getAttentionSwitch()
-    # assign_expertise("Data/preprocessing_data/participantData/NStudy.csv", "Data/preprocessing_data/participantData/Task_Data_V.csv")
+    getAttentionSwitch()
+    assign_expertise("Data/preprocessing_data/participantData/NStudy.csv", "Data/preprocessing_data/participantData/Task_Data_V.csv")
