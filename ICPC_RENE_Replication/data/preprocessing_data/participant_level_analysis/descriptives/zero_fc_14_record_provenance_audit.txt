@@ -1,0 +1,178 @@
+ZERO-TOTAL-FIXATION-COUNT PROVENANCE AUDIT
+
+Scope: the fixed 629 Participant × Method cohort; no data correction, model
+refitting, participant removal, or plot generation. FC and FD below refer to
+token AOIs between the raw gaze columns geometry and code. Stored FD is the
+sum of token mean-FD values, not an overall mean. A token hit is a value of 1.
+The unique-token count includes hits on any row, not just fixation rows.
+
+1. COMPLETE 14-RECORD AUDIT
+
+Participant | Method (rating suffix) | stored FC | stored token FD sum | raw fixation rows | raw token-active rows | raw fixation+token rows | unique token AOIs hit | reconstructed FC | reconstructed token FD sum | classification
+310 | BFSdist_44521080 | 0 | 0 | 496 | 6 | 3 | 3 | 0 | 0 | A
+106 | add_4114383 | 0 | 0 | 163 | 15 | 0 | 10 | 0 | 0 | B
+189 | clearFieldersFromField_45147874 | 0 | 0 | 477 | 19 | 19 | 3 | 0 | 0 | A
+310 | clearFieldersFromField_45147874 | 0 | 0 | 240 | 3 | 3 | 3 | 0 | 0 | A
+106 | compareTo_17121898 | 0 | 0 | 1285 | 30 | 12 | 9 | 0 | 0 | A
+310 | getBackCommand2_29601536 | 0 | 0 | 81 | 4 | 1 | 2 | 0 | 0 | A
+310 | getUserNameFromCookie_1694531 | 0 | 0 | 575 | 1 | 1 | 1 | 0 | 0 | A
+318 | getUserNameFromCookie_1694531 | 0 | 0 | 664 | 6 | 5 | 3 | 0 | 0 | A
+318 | isInvalidEmailLink_49250848 | 0 | 0 | 199 | 7 | 3 | 3 | 0 | 0 | A
+106 | setGenJarDir_31789275 | 0 | 0 | 4 | 1 | 0 | 1 | 0 | 0 | B
+186 | swapItems_36634895 | 0 | 0 | 470 | 19 | 19 | 4 | 0 | 0 | A
+310 | swapItems_36634895 | 0 | 0 | 248 | 1 | 1 | 1 | 0 | 0 | A
+310 | testNegativeParseCases_31696447 | 0 | 0 | 563 | 1 | 0 | 1 | 0 | 0 | B
+318 | testSetWelcomeMsg_33719869 | 0 | 0 | 187 | 10 | 2 | 4 | 0 | 0 | A
+
+A = Confirmed zero under the original algorithm and the available annotated
+gaze, despite fixation-labelled token hits. Whether this algorithm adequately
+captures those hits as fixation events is a measurement-definition issue,
+not a confirmed source-file processing error.
+B = Confirmed zero under the original algorithm; no raw row simultaneously
+has a fixation label and an active token AOI. This does not establish that the
+participant never saw the code.
+All 14 gaze files were available. All 539 stored token FC values and all 539
+stored token FD values matched the independent original-algorithm reconstruction,
+including the convention that an empty duration list is stored as FD=0.
+No missing gaze file or mismatched token header is needed to explain these zeros.
+Full-file byte-for-byte producer provenance is not established by reproduction
+alone. None of these 14 is classified as a confirmed processing error.
+
+2. ORIGINAL PRODUCER AND WHY HITS CAN YIELD ZERO
+
+Original public source (pinned revision):
+https://github.com/largehappygroup/codesummary_eyetracking/blob/278d1ff4b12073a5be0f95b4078e524bf6d3f98c/analysis/fixationCountAndDuration.py
+load_and_preprocess_data downsamples participants with participant_id <300 by
+taking every second row, resets the row index, and uses system_timestamp /
+1,000,000 for the time base. init_variables initializes every token column
+between geometry and code. process_df scans the resulting rows and chooses
+the first active AOI when multiple columns equal 1.
+
+On the first fixation-labelled hit, the function sets fix_flag and prev_aoi,
+but does not set aoi_flag. A subsequent fixation-labelled row on that same
+first-selected AOI while fix_flag remains set enables aoi_flag. A count and
+duration are recorded only later on qualifying AOI/no-AOI or fixation-state
+transitions. The original process_df does not flush a final unfinished
+fixation at end of file. calculate_mean_fixation stores 0 for an empty
+per-token duration list. Thus even a fixation-labelled AOI hit is not itself
+one counted event.
+
+For these 14 records the independently reconstructed original state machine
+never enabled aoi_flag for any token. This directly explains all 14 zeros;
+none had a pending enabled fixation at EOF. After the original participant<300
+downsampling, fixation+token-active row counts in the table order above were:
+3, 0, 6, 3, 4, 1, 1, 5, 3, 0, 9, 1, 0, 2. Some isolated hits were lost by
+downsampling, and other hits did not satisfy the state-machine sequence.
+For example, 189/clearFieldersFromField has 19 raw overlapping rows but 6
+after downsampling and no aoi_flag activation. This does not imply 19
+independent fixation events.
+
+The original main appends per-method token FC and FD CSVs, matching the layout
+of the stored matrices. Its algorithm and writing path are a strong candidate
+producer, supported by exact reconstruction, but the history of the particular
+checked-in files has not been independently proven.
+
+The later local step2_statisticalAnalysis/fixationCountAndDuration.py differs:
+it filters AOIs through a participant-method scanpath, uses function_id rather
+than system_timestamp as its time base, has downsampling disabled, includes an
+EOF flush, and its main writes a scanpath-duration pickle rather than the
+per-method FC/FD matrices. The available scanpath mapping has no entry for
+12/14 cases; its two entries have zero exact overlap with the original token
+headers. That filter could yield zeros in the later code, but it is NOT required
+to explain the checked-in matrices: even a positive reference (318,
+actionPerformed) has no scanpath entry and its stored FC=6 is exactly
+reproduced by the original unfiltered producer. Do not attribute these 14
+stored zeros to scanpath filtering as a demonstrated cause.
+
+3. INDEPENDENT RECONSTRUCTION AND POSITIVE REFERENCES
+
+Reconstruction was implemented independently from the original state-machine
+transitions and compared token-by-token with direct execution of the original
+public process_df and calculate_mean_fixation. Original sampling, first-active
+selection, timestamps, state changes, end-of-file behavior, and zero-duration
+convention were retained. No inferred extra fixation events were added.
+
+Participant | Method | stored FC | reconstructed FC | FC tokens matching | FD tokens matching | stored weighted mean FD | reconstructed weighted mean FD
+106 | BFSdist | 1 | 1 | 62/62 | 62/62 | 0.0666710000 | 0.0666710000
+111 | BFSdist | 31 | 31 | 62/62 | 62/62 | 0.0379041613 | 0.0379041613
+147 | BFSdist | 149 | 149 | 62/62 | 62/62 | 0.0361313221 | 0.0361313221
+310 | actionPerformed | 11 | 11 | 46/46 | 46/46 | 0.0257576363 | 0.0257576363
+318 | actionPerformed | 6 | 6 | 46/46 | 46/46 | 0.0250010000 | 0.0250010000
+
+FC exact equality and FD equality within rtol=1e-8, atol=1e-10 were checked
+for all 278 reference tokens. All 14 zero records also matched token-by-token.
+References include participants below and above 300, but five examples do not
+prove that every stored row was generated by this version or that the
+algorithm is an ideal fixation detector.
+
+4. RECORD-SPECIFIC SEMANTIC EVIDENCE AND DOWNSTREAM DEPENDENCIES
+
+Focal categories with at least one raw fixation-labelled token hit (these are
+hits, NOT reconstructed fixation counts; empty means none among the eight):
+310 BFSdist: Loop.
+106 add: none.
+189 clearFieldersFromField: Loop.
+310 clearFieldersFromField: Conditional Statement, Loop.
+106 compareTo: Function/Method Declaration, Conditional Statement, Parameter.
+310 getBackCommand2: Conditional Block.
+310 getUserNameFromCookie: Loop.
+318 getUserNameFromCookie: Function/Method Declaration, Variable Declaration, Loop.
+318 isInvalidEmailLink: Function/Method Declaration.
+106 setGenJarDir: none.
+186 swapItems: Conditional Statement, Conditional Block.
+310 swapItems: Conditional Block.
+310 testNegativeParseCases: none.
+318 testSetWelcomeMsg: Function/Method Declaration, Method Call.
+Additional nonfocal mapped categories may exist. Structural availability and
+actual future event counts must be checked before changing any category metric.
+
+For EVERY record, the independently reconstructed original FC and FD equal
+the stored FC and FD, so applying this verified original reconstruction would
+change NONE of the following: overall FC or FD, token switches, code-summary
+switches, semantic FC or FD, semantic switches, or AggregateQuality. Therefore
+NO existing LMER or participant-level regression requires rerunning on the
+basis of this reconstruction. In particular, Participant 310's retained
+Parameter FD=0 is not changed by this original-rule reconstruction; the two
+zero-total-FC Parameter-containing methods have raw fixation-labelled hits
+in Loop or Conditional Block, not in Parameter. Other methods and original
+recording limitations remain relevant to the broader interpretation.
+
+If a different scientifically justified extraction rule is later approved and
+actually changes a record's token FC/FD, the following are conditional
+dependencies, not demonstrated corrections:
+- Overall FC changes if any token count changes; overall weighted FD and
+  eligibility change if relevant positive token counts/durations change.
+  The task-level RQ1 overall FC/FD mixed models and RQ2 overall FC/FD
+  quality-group models, and the participant-level Overall Visual Attention
+  regression, then require rebuilding for affected inputs.
+- Semantic FC and FD change only for mapped categories receiving changed
+  tokens; FC proportions also use total method FC in their denominator, so
+  all present focal categories' proportions for that method may change when a
+  formerly zero method becomes positive. Rebuild the relevant task-level RQ1
+  and RQ2 semantic FC/FD models and participant-level Semantic FC and Semantic
+  FD regressions for affected variables/samples. Overlapping semantic mappings
+  can cause one token to contribute to multiple categories.
+- Token Switches, Code-Summary Switches, and semantic-switch counts are
+  independently derived from gaze AOI sequences rather than stored token FC/FD.
+  Their participant-level switch shares use reported token-switch counts, not
+  FC. The standalone task-level switch models and participant-level Semantic
+  Switches regression need not be rerun if gaze, category map, switch rules,
+  cohort, and switches are unchanged. The Token Switches coefficient within
+  the joint Overall Visual Attention regression can nevertheless change when
+  its FC/FD covariates change; update that follow-up if it does.
+- AggregateQuality is independently derived from ratings; it does not change
+  merely because FC/FD is recalculated. All conclusions assume a fixed cohort
+  and unchanged source mappings. Recompute any affected multiple-testing
+  adjustments across their complete prespecified family.
+
+5. RECOMMENDATION
+
+Retain the existing stored values when reproducing the original algorithm;
+do not label the 11 AOI-hit cases as definitive absence of gaze. Before
+adopting an alternative fixation-event definition, review the first-active
+selection, consecutive-hit state requirement, downsampling, EOF behavior,
+and timestamp provenance against the study's tracker/event documentation.
+Specify and validate the alternative on positive and edge-case records,
+quantify category and participant-level changes, then decide separately
+whether rerunning dependent analyses is warranted. Do not silently substitute
+counts, zeros, or missing values.

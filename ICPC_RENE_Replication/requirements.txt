@@ -1,0 +1,9 @@
+numpy==2.3.2
+pandas==2.3.2
+scipy==1.16.2
+statsmodels==0.14.5
+matplotlib==3.11.2
+Pillow==13.0.0
+ipykernel==7.4.0
+nbformat==5.10.4
+nbclient==0.10.2

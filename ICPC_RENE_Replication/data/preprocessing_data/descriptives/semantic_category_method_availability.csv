@@ -1,0 +1,1255 @@
+Method,SemanticCategory,CategoryPresent,NumberOfTokensInCategory
+BFSdist,Argument,False,0
+BFSdist,Assignment,False,0
+BFSdist,Comment,True,1
+BFSdist,Conditional Block,True,10
+BFSdist,Conditional Statement,True,10
+BFSdist,Exception Handling,False,0
+BFSdist,External Class,False,0
+BFSdist,Externally Defined Variable Or Function,False,0
+BFSdist,Method Call,False,0
+BFSdist,Function/Method Declaration,True,3
+BFSdist,Index Operation,False,0
+BFSdist,Literal,False,0
+BFSdist,Loop,True,28
+BFSdist,Operation,False,0
+BFSdist,Operator,False,0
+BFSdist,Parameter,True,6
+BFSdist,Return,False,0
+BFSdist,Variable,False,0
+BFSdist,Variable Declaration,True,4
+abstractMatrix3D,Argument,True,3
+abstractMatrix3D,Assignment,True,9
+abstractMatrix3D,Comment,True,1
+abstractMatrix3D,Conditional Block,False,0
+abstractMatrix3D,Conditional Statement,False,0
+abstractMatrix3D,Exception Handling,False,0
+abstractMatrix3D,External Class,False,0
+abstractMatrix3D,Externally Defined Variable Or Function,True,14
+abstractMatrix3D,Method Call,False,0
+abstractMatrix3D,Function/Method Declaration,True,3
+abstractMatrix3D,Index Operation,False,0
+abstractMatrix3D,Literal,False,0
+abstractMatrix3D,Loop,False,0
+abstractMatrix3D,Operation,False,0
+abstractMatrix3D,Operator,False,0
+abstractMatrix3D,Parameter,True,6
+abstractMatrix3D,Return,True,2
+abstractMatrix3D,Variable,True,9
+abstractMatrix3D,Variable Declaration,True,7
+actionPerformed,Argument,False,0
+actionPerformed,Assignment,False,0
+actionPerformed,Comment,False,0
+actionPerformed,Conditional Block,True,10
+actionPerformed,Conditional Statement,True,9
+actionPerformed,Exception Handling,False,0
+actionPerformed,External Class,False,0
+actionPerformed,Externally Defined Variable Or Function,False,0
+actionPerformed,Method Call,False,0
+actionPerformed,Function/Method Declaration,True,3
+actionPerformed,Index Operation,False,0
+actionPerformed,Literal,False,0
+actionPerformed,Loop,True,14
+actionPerformed,Operation,False,0
+actionPerformed,Operator,False,0
+actionPerformed,Parameter,True,2
+actionPerformed,Return,False,0
+actionPerformed,Variable,False,0
+actionPerformed,Variable Declaration,True,5
+add,Argument,False,0
+add,Assignment,False,0
+add,Comment,False,0
+add,Conditional Block,True,3
+add,Conditional Statement,True,16
+add,Exception Handling,False,0
+add,External Class,False,0
+add,Externally Defined Variable Or Function,False,0
+add,Method Call,False,0
+add,Function/Method Declaration,True,3
+add,Index Operation,False,0
+add,Literal,False,0
+add,Loop,True,19
+add,Operation,False,0
+add,Operator,False,0
+add,Parameter,True,2
+add,Return,True,4
+add,Variable,False,0
+add,Variable Declaration,True,4
+addPKColumn,Argument,True,1
+addPKColumn,Assignment,False,0
+addPKColumn,Comment,False,0
+addPKColumn,Conditional Block,False,0
+addPKColumn,Conditional Statement,True,4
+addPKColumn,Exception Handling,True,14
+addPKColumn,External Class,False,0
+addPKColumn,Externally Defined Variable Or Function,True,1
+addPKColumn,Method Call,True,1
+addPKColumn,Function/Method Declaration,True,3
+addPKColumn,Index Operation,False,0
+addPKColumn,Literal,False,0
+addPKColumn,Loop,False,0
+addPKColumn,Operation,False,0
+addPKColumn,Operator,False,0
+addPKColumn,Parameter,True,2
+addPKColumn,Return,False,0
+addPKColumn,Variable,False,0
+addPKColumn,Variable Declaration,True,7
+addRotation,Argument,True,4
+addRotation,Assignment,True,1
+addRotation,Comment,False,0
+addRotation,Conditional Block,False,0
+addRotation,Conditional Statement,False,0
+addRotation,Exception Handling,False,0
+addRotation,External Class,True,1
+addRotation,Externally Defined Variable Or Function,True,2
+addRotation,Method Call,False,0
+addRotation,Function/Method Declaration,True,3
+addRotation,Index Operation,False,0
+addRotation,Literal,False,0
+addRotation,Loop,False,0
+addRotation,Operation,False,0
+addRotation,Operator,False,0
+addRotation,Parameter,True,4
+addRotation,Return,False,0
+addRotation,Variable,True,1
+addRotation,Variable Declaration,True,19
+appendDeclarations,Argument,False,0
+appendDeclarations,Assignment,False,0
+appendDeclarations,Comment,False,0
+appendDeclarations,Conditional Block,True,8
+appendDeclarations,Conditional Statement,True,6
+appendDeclarations,Exception Handling,False,0
+appendDeclarations,External Class,False,0
+appendDeclarations,Externally Defined Variable Or Function,False,0
+appendDeclarations,Method Call,False,0
+appendDeclarations,Function/Method Declaration,True,3
+appendDeclarations,Index Operation,False,0
+appendDeclarations,Literal,False,0
+appendDeclarations,Loop,False,0
+appendDeclarations,Operation,False,0
+appendDeclarations,Operator,False,0
+appendDeclarations,Parameter,True,4
+appendDeclarations,Return,False,0
+appendDeclarations,Variable,False,0
+appendDeclarations,Variable Declaration,False,0
+clearFieldersFromField,Argument,False,0
+clearFieldersFromField,Assignment,False,0
+clearFieldersFromField,Comment,True,1
+clearFieldersFromField,Conditional Block,False,0
+clearFieldersFromField,Conditional Statement,True,9
+clearFieldersFromField,Exception Handling,False,0
+clearFieldersFromField,External Class,False,0
+clearFieldersFromField,Externally Defined Variable Or Function,False,0
+clearFieldersFromField,Method Call,False,0
+clearFieldersFromField,Function/Method Declaration,True,3
+clearFieldersFromField,Index Operation,False,0
+clearFieldersFromField,Literal,False,0
+clearFieldersFromField,Loop,True,24
+clearFieldersFromField,Operation,False,0
+clearFieldersFromField,Operator,False,0
+clearFieldersFromField,Parameter,False,0
+clearFieldersFromField,Return,False,0
+clearFieldersFromField,Variable,False,0
+clearFieldersFromField,Variable Declaration,False,0
+compareTo,Argument,False,0
+compareTo,Assignment,False,0
+compareTo,Comment,False,0
+compareTo,Conditional Block,False,0
+compareTo,Conditional Statement,True,30
+compareTo,Exception Handling,False,0
+compareTo,External Class,False,0
+compareTo,Externally Defined Variable Or Function,False,0
+compareTo,Method Call,False,0
+compareTo,Function/Method Declaration,True,3
+compareTo,Index Operation,False,0
+compareTo,Literal,False,0
+compareTo,Loop,False,0
+compareTo,Operation,False,0
+compareTo,Operator,False,0
+compareTo,Parameter,True,2
+compareTo,Return,True,10
+compareTo,Variable,False,0
+compareTo,Variable Declaration,False,0
+createCacheFile,Argument,True,2
+createCacheFile,Assignment,False,0
+createCacheFile,Comment,False,0
+createCacheFile,Conditional Block,False,0
+createCacheFile,Conditional Statement,False,0
+createCacheFile,Exception Handling,True,2
+createCacheFile,External Class,True,1
+createCacheFile,Externally Defined Variable Or Function,False,0
+createCacheFile,Method Call,True,3
+createCacheFile,Function/Method Declaration,True,3
+createCacheFile,Index Operation,False,0
+createCacheFile,Literal,False,0
+createCacheFile,Loop,False,0
+createCacheFile,Operation,False,0
+createCacheFile,Operator,False,0
+createCacheFile,Parameter,True,6
+createCacheFile,Return,False,0
+createCacheFile,Variable,True,1
+createCacheFile,Variable Declaration,True,8
+createChecklistItem,Argument,True,6
+createChecklistItem,Assignment,False,0
+createChecklistItem,Comment,False,0
+createChecklistItem,Conditional Block,False,0
+createChecklistItem,Conditional Statement,False,0
+createChecklistItem,Exception Handling,False,0
+createChecklistItem,External Class,False,0
+createChecklistItem,Externally Defined Variable Or Function,False,0
+createChecklistItem,Method Call,True,3
+createChecklistItem,Function/Method Declaration,True,3
+createChecklistItem,Index Operation,False,0
+createChecklistItem,Literal,False,0
+createChecklistItem,Loop,False,0
+createChecklistItem,Operation,False,0
+createChecklistItem,Operator,False,0
+createChecklistItem,Parameter,True,6
+createChecklistItem,Return,True,6
+createChecklistItem,Variable,True,3
+createChecklistItem,Variable Declaration,True,5
+deleteCascade,Argument,True,17
+deleteCascade,Assignment,False,0
+deleteCascade,Comment,True,4
+deleteCascade,Conditional Block,False,0
+deleteCascade,Conditional Statement,False,0
+deleteCascade,Exception Handling,False,0
+deleteCascade,External Class,False,0
+deleteCascade,Externally Defined Variable Or Function,True,5
+deleteCascade,Method Call,True,4
+deleteCascade,Function/Method Declaration,True,3
+deleteCascade,Index Operation,False,0
+deleteCascade,Literal,False,0
+deleteCascade,Loop,False,0
+deleteCascade,Operation,False,0
+deleteCascade,Operator,False,0
+deleteCascade,Parameter,True,2
+deleteCascade,Return,False,0
+deleteCascade,Variable,False,0
+deleteCascade,Variable Declaration,False,0
+equals,Argument,False,0
+equals,Assignment,False,0
+equals,Comment,False,0
+equals,Conditional Block,False,0
+equals,Conditional Statement,True,9
+equals,Exception Handling,False,0
+equals,External Class,False,0
+equals,Externally Defined Variable Or Function,False,0
+equals,Method Call,False,0
+equals,Function/Method Declaration,True,3
+equals,Index Operation,False,0
+equals,Literal,False,0
+equals,Loop,False,0
+equals,Operation,False,0
+equals,Operator,False,0
+equals,Parameter,True,2
+equals,Return,True,12
+equals,Variable,False,0
+equals,Variable Declaration,True,5
+evaluate,Argument,False,0
+evaluate,Assignment,False,0
+evaluate,Comment,False,0
+evaluate,Conditional Block,False,0
+evaluate,Conditional Statement,True,5
+evaluate,Exception Handling,True,6
+evaluate,External Class,False,0
+evaluate,Externally Defined Variable Or Function,False,0
+evaluate,Method Call,False,0
+evaluate,Function/Method Declaration,True,3
+evaluate,Index Operation,False,0
+evaluate,Literal,False,0
+evaluate,Loop,False,0
+evaluate,Operation,False,0
+evaluate,Operator,False,0
+evaluate,Parameter,True,2
+evaluate,Return,True,6
+evaluate,Variable,False,0
+evaluate,Variable Declaration,True,8
+exportXVRL,Argument,True,3
+exportXVRL,Assignment,False,0
+exportXVRL,Comment,False,0
+exportXVRL,Conditional Block,True,4
+exportXVRL,Conditional Statement,True,4
+exportXVRL,Exception Handling,True,2
+exportXVRL,External Class,False,0
+exportXVRL,Externally Defined Variable Or Function,False,0
+exportXVRL,Method Call,True,1
+exportXVRL,Function/Method Declaration,True,3
+exportXVRL,Index Operation,False,0
+exportXVRL,Literal,False,0
+exportXVRL,Loop,False,0
+exportXVRL,Operation,False,0
+exportXVRL,Operator,False,0
+exportXVRL,Parameter,True,2
+exportXVRL,Return,False,0
+exportXVRL,Variable,True,1
+exportXVRL,Variable Declaration,True,16
+getApplicableLaw,Argument,False,0
+getApplicableLaw,Assignment,False,0
+getApplicableLaw,Comment,False,0
+getApplicableLaw,Conditional Block,False,0
+getApplicableLaw,Conditional Statement,True,10
+getApplicableLaw,Exception Handling,True,3
+getApplicableLaw,External Class,False,0
+getApplicableLaw,Externally Defined Variable Or Function,False,0
+getApplicableLaw,Method Call,False,0
+getApplicableLaw,Function/Method Declaration,True,3
+getApplicableLaw,Index Operation,False,0
+getApplicableLaw,Literal,False,0
+getApplicableLaw,Loop,True,12
+getApplicableLaw,Operation,False,0
+getApplicableLaw,Operator,False,0
+getApplicableLaw,Parameter,True,2
+getApplicableLaw,Return,True,4
+getApplicableLaw,Variable,False,0
+getApplicableLaw,Variable Declaration,False,0
+getBackCommand2,Argument,False,0
+getBackCommand2,Assignment,False,0
+getBackCommand2,Comment,True,5
+getBackCommand2,Conditional Block,True,8
+getBackCommand2,Conditional Statement,True,4
+getBackCommand2,Exception Handling,False,0
+getBackCommand2,External Class,False,0
+getBackCommand2,Externally Defined Variable Or Function,False,0
+getBackCommand2,Method Call,False,0
+getBackCommand2,Function/Method Declaration,True,3
+getBackCommand2,Index Operation,False,0
+getBackCommand2,Literal,False,0
+getBackCommand2,Loop,False,0
+getBackCommand2,Operation,False,0
+getBackCommand2,Operator,False,0
+getBackCommand2,Parameter,False,0
+getBackCommand2,Return,True,2
+getBackCommand2,Variable,False,0
+getBackCommand2,Variable Declaration,False,0
+getBackCommand22,Argument,False,0
+getBackCommand22,Assignment,False,0
+getBackCommand22,Comment,True,5
+getBackCommand22,Conditional Block,True,8
+getBackCommand22,Conditional Statement,True,4
+getBackCommand22,Exception Handling,False,0
+getBackCommand22,External Class,False,0
+getBackCommand22,Externally Defined Variable Or Function,False,0
+getBackCommand22,Method Call,False,0
+getBackCommand22,Function/Method Declaration,True,3
+getBackCommand22,Index Operation,False,0
+getBackCommand22,Literal,False,0
+getBackCommand22,Loop,False,0
+getBackCommand22,Operation,False,0
+getBackCommand22,Operator,False,0
+getBackCommand22,Parameter,False,0
+getBackCommand22,Return,True,2
+getBackCommand22,Variable,False,0
+getBackCommand22,Variable Declaration,False,0
+getClassNameForLookAndFeel,Argument,False,0
+getClassNameForLookAndFeel,Assignment,False,0
+getClassNameForLookAndFeel,Comment,False,0
+getClassNameForLookAndFeel,Conditional Block,True,9
+getClassNameForLookAndFeel,Conditional Statement,True,5
+getClassNameForLookAndFeel,Exception Handling,False,0
+getClassNameForLookAndFeel,External Class,False,0
+getClassNameForLookAndFeel,Externally Defined Variable Or Function,False,0
+getClassNameForLookAndFeel,Method Call,False,0
+getClassNameForLookAndFeel,Function/Method Declaration,True,3
+getClassNameForLookAndFeel,Index Operation,False,0
+getClassNameForLookAndFeel,Literal,False,0
+getClassNameForLookAndFeel,Loop,False,0
+getClassNameForLookAndFeel,Operation,False,0
+getClassNameForLookAndFeel,Operator,False,0
+getClassNameForLookAndFeel,Parameter,True,2
+getClassNameForLookAndFeel,Return,True,5
+getClassNameForLookAndFeel,Variable,False,0
+getClassNameForLookAndFeel,Variable Declaration,False,0
+getEffect,Argument,False,0
+getEffect,Assignment,False,0
+getEffect,Comment,False,0
+getEffect,Conditional Block,False,0
+getEffect,Conditional Statement,True,14
+getEffect,Exception Handling,False,0
+getEffect,External Class,False,0
+getEffect,Externally Defined Variable Or Function,True,1
+getEffect,Method Call,False,0
+getEffect,Function/Method Declaration,True,3
+getEffect,Index Operation,False,0
+getEffect,Literal,False,0
+getEffect,Loop,True,8
+getEffect,Operation,False,0
+getEffect,Operator,False,0
+getEffect,Parameter,True,2
+getEffect,Return,True,4
+getEffect,Variable,False,0
+getEffect,Variable Declaration,True,6
+getImageWithSource,Argument,False,0
+getImageWithSource,Assignment,False,0
+getImageWithSource,Comment,False,0
+getImageWithSource,Conditional Block,False,0
+getImageWithSource,Conditional Statement,True,11
+getImageWithSource,Exception Handling,False,0
+getImageWithSource,External Class,False,0
+getImageWithSource,Externally Defined Variable Or Function,False,0
+getImageWithSource,Method Call,False,0
+getImageWithSource,Function/Method Declaration,True,3
+getImageWithSource,Index Operation,False,0
+getImageWithSource,Literal,False,0
+getImageWithSource,Loop,True,6
+getImageWithSource,Operation,False,0
+getImageWithSource,Operator,False,0
+getImageWithSource,Parameter,True,2
+getImageWithSource,Return,True,5
+getImageWithSource,Variable,False,0
+getImageWithSource,Variable Declaration,True,4
+getJSplitPane,Argument,False,0
+getJSplitPane,Assignment,False,0
+getJSplitPane,Comment,False,0
+getJSplitPane,Conditional Block,True,24
+getJSplitPane,Conditional Statement,True,4
+getJSplitPane,Exception Handling,False,0
+getJSplitPane,External Class,False,0
+getJSplitPane,Externally Defined Variable Or Function,False,0
+getJSplitPane,Method Call,False,0
+getJSplitPane,Function/Method Declaration,True,3
+getJSplitPane,Index Operation,False,0
+getJSplitPane,Literal,False,0
+getJSplitPane,Loop,False,0
+getJSplitPane,Operation,False,0
+getJSplitPane,Operator,False,0
+getJSplitPane,Parameter,False,0
+getJSplitPane,Return,True,2
+getJSplitPane,Variable,False,0
+getJSplitPane,Variable Declaration,False,0
+getMenuAdministracion,Argument,False,0
+getMenuAdministracion,Assignment,False,0
+getMenuAdministracion,Comment,True,2
+getMenuAdministracion,Conditional Block,True,20
+getMenuAdministracion,Conditional Statement,True,4
+getMenuAdministracion,Exception Handling,False,0
+getMenuAdministracion,External Class,False,0
+getMenuAdministracion,Externally Defined Variable Or Function,False,0
+getMenuAdministracion,Method Call,False,0
+getMenuAdministracion,Function/Method Declaration,True,3
+getMenuAdministracion,Index Operation,False,0
+getMenuAdministracion,Literal,False,0
+getMenuAdministracion,Loop,False,0
+getMenuAdministracion,Operation,False,0
+getMenuAdministracion,Operator,False,0
+getMenuAdministracion,Parameter,False,0
+getMenuAdministracion,Return,True,2
+getMenuAdministracion,Variable,False,0
+getMenuAdministracion,Variable Declaration,False,0
+getNAGString,Argument,False,0
+getNAGString,Assignment,False,0
+getNAGString,Comment,False,0
+getNAGString,Conditional Block,False,0
+getNAGString,Conditional Statement,True,16
+getNAGString,Exception Handling,False,0
+getNAGString,External Class,False,0
+getNAGString,Externally Defined Variable Or Function,False,0
+getNAGString,Method Call,False,0
+getNAGString,Function/Method Declaration,True,3
+getNAGString,Index Operation,False,0
+getNAGString,Literal,False,0
+getNAGString,Loop,True,19
+getNAGString,Operation,False,0
+getNAGString,Operator,False,0
+getNAGString,Parameter,True,2
+getNAGString,Return,True,5
+getNAGString,Variable,False,0
+getNAGString,Variable Declaration,True,13
+getRemoteObject,Argument,False,0
+getRemoteObject,Assignment,False,0
+getRemoteObject,Comment,False,0
+getRemoteObject,Conditional Block,False,0
+getRemoteObject,Conditional Statement,True,13
+getRemoteObject,Exception Handling,True,12
+getRemoteObject,External Class,False,0
+getRemoteObject,Externally Defined Variable Or Function,False,0
+getRemoteObject,Method Call,False,0
+getRemoteObject,Function/Method Declaration,True,3
+getRemoteObject,Index Operation,False,0
+getRemoteObject,Literal,False,0
+getRemoteObject,Loop,False,0
+getRemoteObject,Operation,False,0
+getRemoteObject,Operator,False,0
+getRemoteObject,Parameter,True,2
+getRemoteObject,Return,True,3
+getRemoteObject,Variable,False,0
+getRemoteObject,Variable Declaration,False,0
+getRodinDBStatus,Argument,False,0
+getRodinDBStatus,Assignment,False,0
+getRodinDBStatus,Comment,True,3
+getRodinDBStatus,Conditional Block,False,0
+getRodinDBStatus,Conditional Statement,True,5
+getRodinDBStatus,Exception Handling,False,0
+getRodinDBStatus,External Class,False,0
+getRodinDBStatus,Externally Defined Variable Or Function,False,0
+getRodinDBStatus,Method Call,False,0
+getRodinDBStatus,Function/Method Declaration,True,3
+getRodinDBStatus,Index Operation,False,0
+getRodinDBStatus,Literal,False,0
+getRodinDBStatus,Loop,False,0
+getRodinDBStatus,Operation,False,0
+getRodinDBStatus,Operator,False,0
+getRodinDBStatus,Parameter,False,0
+getRodinDBStatus,Return,True,8
+getRodinDBStatus,Variable,False,0
+getRodinDBStatus,Variable Declaration,True,5
+getTargetServiceName,Argument,False,0
+getTargetServiceName,Assignment,False,0
+getTargetServiceName,Comment,True,1
+getTargetServiceName,Conditional Block,False,0
+getTargetServiceName,Conditional Statement,True,8
+getTargetServiceName,Exception Handling,True,2
+getTargetServiceName,External Class,False,0
+getTargetServiceName,Externally Defined Variable Or Function,False,0
+getTargetServiceName,Method Call,False,0
+getTargetServiceName,Function/Method Declaration,True,3
+getTargetServiceName,Index Operation,False,0
+getTargetServiceName,Literal,False,0
+getTargetServiceName,Loop,False,0
+getTargetServiceName,Operation,False,0
+getTargetServiceName,Operator,False,0
+getTargetServiceName,Parameter,True,2
+getTargetServiceName,Return,True,12
+getTargetServiceName,Variable,False,0
+getTargetServiceName,Variable Declaration,True,10
+getUserNameFromCookie,Argument,False,0
+getUserNameFromCookie,Assignment,False,0
+getUserNameFromCookie,Comment,True,1
+getUserNameFromCookie,Conditional Block,False,0
+getUserNameFromCookie,Conditional Statement,True,13
+getUserNameFromCookie,Exception Handling,True,2
+getUserNameFromCookie,External Class,False,0
+getUserNameFromCookie,Externally Defined Variable Or Function,False,0
+getUserNameFromCookie,Method Call,False,0
+getUserNameFromCookie,Function/Method Declaration,True,3
+getUserNameFromCookie,Index Operation,False,0
+getUserNameFromCookie,Literal,False,0
+getUserNameFromCookie,Loop,True,23
+getUserNameFromCookie,Operation,False,0
+getUserNameFromCookie,Operator,False,0
+getUserNameFromCookie,Parameter,False,0
+getUserNameFromCookie,Return,True,2
+getUserNameFromCookie,Variable,False,0
+getUserNameFromCookie,Variable Declaration,True,9
+go,Argument,True,6
+go,Assignment,False,0
+go,Comment,True,2
+go,Conditional Block,True,8
+go,Conditional Statement,True,6
+go,Exception Handling,True,3
+go,External Class,True,1
+go,Externally Defined Variable Or Function,True,3
+go,Method Call,True,3
+go,Function/Method Declaration,True,3
+go,Index Operation,False,0
+go,Literal,False,0
+go,Loop,False,0
+go,Operation,False,0
+go,Operator,True,1
+go,Parameter,True,6
+go,Return,False,0
+go,Variable,False,0
+go,Variable Declaration,False,0
+goToRegistration,Argument,True,15
+goToRegistration,Assignment,False,0
+goToRegistration,Comment,False,0
+goToRegistration,Conditional Block,False,0
+goToRegistration,Conditional Statement,False,0
+goToRegistration,Exception Handling,False,0
+goToRegistration,External Class,False,0
+goToRegistration,Externally Defined Variable Or Function,True,11
+goToRegistration,Method Call,True,11
+goToRegistration,Function/Method Declaration,True,3
+goToRegistration,Index Operation,False,0
+goToRegistration,Literal,False,0
+goToRegistration,Loop,False,0
+goToRegistration,Operation,False,0
+goToRegistration,Operator,False,0
+goToRegistration,Parameter,False,0
+goToRegistration,Return,False,0
+goToRegistration,Variable,False,0
+goToRegistration,Variable Declaration,False,0
+handleHalt,Argument,False,0
+handleHalt,Assignment,False,0
+handleHalt,Comment,True,3
+handleHalt,Conditional Block,True,2
+handleHalt,Conditional Statement,True,5
+handleHalt,Exception Handling,False,0
+handleHalt,External Class,True,1
+handleHalt,Externally Defined Variable Or Function,False,0
+handleHalt,Method Call,True,1
+handleHalt,Function/Method Declaration,True,3
+handleHalt,Index Operation,False,0
+handleHalt,Literal,True,1
+handleHalt,Loop,False,0
+handleHalt,Operation,False,0
+handleHalt,Operator,False,0
+handleHalt,Parameter,False,0
+handleHalt,Return,True,4
+handleHalt,Variable,False,0
+handleHalt,Variable Declaration,False,0
+invalidateSession,Argument,True,16
+invalidateSession,Assignment,False,0
+invalidateSession,Comment,False,0
+invalidateSession,Conditional Block,False,0
+invalidateSession,Conditional Statement,False,0
+invalidateSession,Exception Handling,False,0
+invalidateSession,External Class,False,0
+invalidateSession,Externally Defined Variable Or Function,True,6
+invalidateSession,Method Call,True,5
+invalidateSession,Function/Method Declaration,True,3
+invalidateSession,Index Operation,False,0
+invalidateSession,Literal,False,0
+invalidateSession,Loop,False,0
+invalidateSession,Operation,True,1
+invalidateSession,Operator,False,0
+invalidateSession,Parameter,True,4
+invalidateSession,Return,False,0
+invalidateSession,Variable,False,0
+invalidateSession,Variable Declaration,True,1
+isInvalidEmailLink,Argument,False,0
+isInvalidEmailLink,Assignment,False,0
+isInvalidEmailLink,Comment,True,1
+isInvalidEmailLink,Conditional Block,False,0
+isInvalidEmailLink,Conditional Statement,False,0
+isInvalidEmailLink,Exception Handling,False,0
+isInvalidEmailLink,External Class,False,0
+isInvalidEmailLink,Externally Defined Variable Or Function,False,0
+isInvalidEmailLink,Method Call,False,0
+isInvalidEmailLink,Function/Method Declaration,True,3
+isInvalidEmailLink,Index Operation,False,0
+isInvalidEmailLink,Literal,False,0
+isInvalidEmailLink,Loop,False,0
+isInvalidEmailLink,Operation,False,0
+isInvalidEmailLink,Operator,False,0
+isInvalidEmailLink,Parameter,False,0
+isInvalidEmailLink,Return,True,19
+isInvalidEmailLink,Variable,False,0
+isInvalidEmailLink,Variable Declaration,False,0
+liesBetween,Argument,False,0
+liesBetween,Assignment,False,0
+liesBetween,Comment,False,0
+liesBetween,Conditional Block,False,0
+liesBetween,Conditional Statement,True,32
+liesBetween,Exception Handling,False,0
+liesBetween,External Class,False,0
+liesBetween,Externally Defined Variable Or Function,False,0
+liesBetween,Method Call,False,0
+liesBetween,Function/Method Declaration,True,3
+liesBetween,Index Operation,False,0
+liesBetween,Literal,False,0
+liesBetween,Loop,False,0
+liesBetween,Operation,False,0
+liesBetween,Operator,False,0
+liesBetween,Parameter,True,6
+liesBetween,Return,True,6
+liesBetween,Variable,False,0
+liesBetween,Variable Declaration,False,0
+listen,Argument,True,9
+listen,Assignment,False,0
+listen,Comment,False,0
+listen,Conditional Block,False,0
+listen,Conditional Statement,True,1
+listen,Exception Handling,True,2
+listen,External Class,False,0
+listen,Externally Defined Variable Or Function,True,1
+listen,Method Call,False,0
+listen,Function/Method Declaration,True,3
+listen,Index Operation,False,0
+listen,Literal,False,0
+listen,Loop,True,35
+listen,Operation,False,0
+listen,Operator,False,0
+listen,Parameter,False,0
+listen,Return,False,0
+listen,Variable,False,0
+listen,Variable Declaration,False,0
+makeUniqueParagraphForGlobalWithLength,Argument,True,2
+makeUniqueParagraphForGlobalWithLength,Assignment,False,0
+makeUniqueParagraphForGlobalWithLength,Comment,False,0
+makeUniqueParagraphForGlobalWithLength,Conditional Block,False,0
+makeUniqueParagraphForGlobalWithLength,Conditional Statement,True,3
+makeUniqueParagraphForGlobalWithLength,Exception Handling,False,0
+makeUniqueParagraphForGlobalWithLength,External Class,False,0
+makeUniqueParagraphForGlobalWithLength,Externally Defined Variable Or Function,True,1
+makeUniqueParagraphForGlobalWithLength,Method Call,True,1
+makeUniqueParagraphForGlobalWithLength,Function/Method Declaration,True,3
+makeUniqueParagraphForGlobalWithLength,Index Operation,False,0
+makeUniqueParagraphForGlobalWithLength,Literal,False,0
+makeUniqueParagraphForGlobalWithLength,Loop,True,22
+makeUniqueParagraphForGlobalWithLength,Operation,False,0
+makeUniqueParagraphForGlobalWithLength,Operator,False,0
+makeUniqueParagraphForGlobalWithLength,Parameter,True,4
+makeUniqueParagraphForGlobalWithLength,Return,False,0
+makeUniqueParagraphForGlobalWithLength,Variable,False,0
+makeUniqueParagraphForGlobalWithLength,Variable Declaration,True,6
+messageSent,Argument,True,1
+messageSent,Assignment,False,0
+messageSent,Comment,False,0
+messageSent,Conditional Block,True,12
+messageSent,Conditional Statement,True,4
+messageSent,Exception Handling,False,0
+messageSent,External Class,False,0
+messageSent,Externally Defined Variable Or Function,True,2
+messageSent,Method Call,False,0
+messageSent,Function/Method Declaration,True,3
+messageSent,Index Operation,False,0
+messageSent,Literal,False,0
+messageSent,Loop,False,0
+messageSent,Operation,False,0
+messageSent,Operator,False,0
+messageSent,Parameter,True,2
+messageSent,Return,False,0
+messageSent,Variable,False,0
+messageSent,Variable Declaration,True,5
+onAttach,Argument,True,2
+onAttach,Assignment,True,2
+onAttach,Comment,True,4
+onAttach,Conditional Block,False,0
+onAttach,Conditional Statement,True,2
+onAttach,Exception Handling,False,0
+onAttach,External Class,True,1
+onAttach,Externally Defined Variable Or Function,True,2
+onAttach,Method Call,True,1
+onAttach,Function/Method Declaration,True,3
+onAttach,Index Operation,False,0
+onAttach,Literal,False,0
+onAttach,Loop,False,0
+onAttach,Operation,False,0
+onAttach,Operator,False,0
+onAttach,Parameter,False,0
+onAttach,Return,True,1
+onAttach,Variable,False,0
+onAttach,Variable Declaration,False,0
+play,Argument,False,0
+play,Assignment,False,0
+play,Comment,False,0
+play,Conditional Block,True,12
+play,Conditional Statement,True,10
+play,Exception Handling,False,0
+play,External Class,False,0
+play,Externally Defined Variable Or Function,False,0
+play,Method Call,False,0
+play,Function/Method Declaration,True,3
+play,Index Operation,False,0
+play,Literal,False,0
+play,Loop,False,0
+play,Operation,False,0
+play,Operator,False,0
+play,Parameter,False,0
+play,Return,False,0
+play,Variable,False,0
+play,Variable Declaration,False,0
+populateNewList,Argument,True,10
+populateNewList,Assignment,True,1
+populateNewList,Comment,False,0
+populateNewList,Conditional Block,False,0
+populateNewList,Conditional Statement,False,0
+populateNewList,Exception Handling,False,0
+populateNewList,External Class,True,1
+populateNewList,Externally Defined Variable Or Function,True,2
+populateNewList,Method Call,True,1
+populateNewList,Function/Method Declaration,True,3
+populateNewList,Index Operation,False,0
+populateNewList,Literal,False,0
+populateNewList,Loop,True,8
+populateNewList,Operation,False,0
+populateNewList,Operator,False,0
+populateNewList,Parameter,False,0
+populateNewList,Return,False,0
+populateNewList,Variable,False,0
+populateNewList,Variable Declaration,False,0
+readFromFile,Argument,False,0
+readFromFile,Assignment,True,6
+readFromFile,Comment,False,0
+readFromFile,Conditional Block,False,0
+readFromFile,Conditional Statement,False,0
+readFromFile,Exception Handling,True,2
+readFromFile,External Class,False,0
+readFromFile,Externally Defined Variable Or Function,True,8
+readFromFile,Method Call,True,4
+readFromFile,Function/Method Declaration,True,3
+readFromFile,Index Operation,False,0
+readFromFile,Literal,False,0
+readFromFile,Loop,False,0
+readFromFile,Operation,False,0
+readFromFile,Operator,False,0
+readFromFile,Parameter,True,2
+readFromFile,Return,False,0
+readFromFile,Variable,True,4
+readFromFile,Variable Declaration,True,13
+removeService,Argument,False,0
+removeService,Assignment,False,0
+removeService,Comment,False,0
+removeService,Conditional Block,True,12
+removeService,Conditional Statement,True,4
+removeService,Exception Handling,False,0
+removeService,External Class,False,0
+removeService,Externally Defined Variable Or Function,False,0
+removeService,Method Call,False,0
+removeService,Function/Method Declaration,True,3
+removeService,Index Operation,False,0
+removeService,Literal,False,0
+removeService,Loop,False,0
+removeService,Operation,False,0
+removeService,Operator,False,0
+removeService,Parameter,True,2
+removeService,Return,False,0
+removeService,Variable,False,0
+removeService,Variable Declaration,True,7
+saveSetting,Argument,True,12
+saveSetting,Assignment,False,0
+saveSetting,Comment,False,0
+saveSetting,Conditional Block,False,0
+saveSetting,Conditional Statement,False,0
+saveSetting,Exception Handling,False,0
+saveSetting,External Class,False,0
+saveSetting,Externally Defined Variable Or Function,False,0
+saveSetting,Method Call,True,6
+saveSetting,Function/Method Declaration,True,3
+saveSetting,Index Operation,False,0
+saveSetting,Literal,False,0
+saveSetting,Loop,False,0
+saveSetting,Operation,False,0
+saveSetting,Operator,False,0
+saveSetting,Parameter,True,2
+saveSetting,Return,False,0
+saveSetting,Variable,True,6
+saveSetting,Variable Declaration,False,0
+saveToFile,Argument,True,1
+saveToFile,Assignment,False,0
+saveToFile,Comment,False,0
+saveToFile,Conditional Block,False,0
+saveToFile,Conditional Statement,False,0
+saveToFile,Exception Handling,True,3
+saveToFile,External Class,False,0
+saveToFile,Externally Defined Variable Or Function,False,0
+saveToFile,Method Call,True,4
+saveToFile,Function/Method Declaration,True,3
+saveToFile,Index Operation,False,0
+saveToFile,Literal,False,0
+saveToFile,Loop,False,0
+saveToFile,Operation,False,0
+saveToFile,Operator,False,0
+saveToFile,Parameter,True,6
+saveToFile,Return,False,0
+saveToFile,Variable,True,3
+saveToFile,Variable Declaration,True,6
+searchRecipe,Argument,False,0
+searchRecipe,Assignment,False,0
+searchRecipe,Comment,False,0
+searchRecipe,Conditional Block,False,0
+searchRecipe,Conditional Statement,True,16
+searchRecipe,Exception Handling,False,0
+searchRecipe,External Class,False,0
+searchRecipe,Externally Defined Variable Or Function,False,0
+searchRecipe,Method Call,False,0
+searchRecipe,Function/Method Declaration,True,3
+searchRecipe,Index Operation,False,0
+searchRecipe,Literal,False,0
+searchRecipe,Loop,True,12
+searchRecipe,Operation,False,0
+searchRecipe,Operator,False,0
+searchRecipe,Parameter,True,2
+searchRecipe,Return,True,6
+searchRecipe,Variable,False,0
+searchRecipe,Variable Declaration,True,2
+selectBracketingEntries,Argument,True,2
+selectBracketingEntries,Assignment,True,6
+selectBracketingEntries,Comment,True,1
+selectBracketingEntries,Conditional Block,False,0
+selectBracketingEntries,Conditional Statement,False,0
+selectBracketingEntries,Exception Handling,True,2
+selectBracketingEntries,External Class,True,2
+selectBracketingEntries,Externally Defined Variable Or Function,True,10
+selectBracketingEntries,Method Call,False,0
+selectBracketingEntries,Function/Method Declaration,True,3
+selectBracketingEntries,Index Operation,False,0
+selectBracketingEntries,Literal,False,0
+selectBracketingEntries,Loop,False,0
+selectBracketingEntries,Operation,False,0
+selectBracketingEntries,Operator,False,0
+selectBracketingEntries,Parameter,True,5
+selectBracketingEntries,Return,True,4
+selectBracketingEntries,Variable,False,0
+selectBracketingEntries,Variable Declaration,False,0
+setGenJarDir,Argument,True,3
+setGenJarDir,Assignment,False,0
+setGenJarDir,Comment,False,0
+setGenJarDir,Conditional Block,False,0
+setGenJarDir,Conditional Statement,True,4
+setGenJarDir,Exception Handling,False,0
+setGenJarDir,External Class,False,0
+setGenJarDir,Externally Defined Variable Or Function,False,0
+setGenJarDir,Method Call,True,2
+setGenJarDir,Function/Method Declaration,True,3
+setGenJarDir,Index Operation,False,0
+setGenJarDir,Literal,False,0
+setGenJarDir,Loop,True,10
+setGenJarDir,Operation,False,0
+setGenJarDir,Operator,False,0
+setGenJarDir,Parameter,True,4
+setGenJarDir,Return,False,0
+setGenJarDir,Variable,True,1
+setGenJarDir,Variable Declaration,True,5
+setPhoto,Argument,True,2
+setPhoto,Assignment,False,0
+setPhoto,Comment,False,0
+setPhoto,Conditional Block,True,20
+setPhoto,Conditional Statement,True,13
+setPhoto,Exception Handling,True,2
+setPhoto,External Class,False,0
+setPhoto,Externally Defined Variable Or Function,True,1
+setPhoto,Method Call,True,2
+setPhoto,Function/Method Declaration,True,3
+setPhoto,Index Operation,False,0
+setPhoto,Literal,False,0
+setPhoto,Loop,False,0
+setPhoto,Operation,False,0
+setPhoto,Operator,False,0
+setPhoto,Parameter,True,4
+setPhoto,Return,False,0
+setPhoto,Variable,False,0
+setPhoto,Variable Declaration,True,4
+setSecurityMode,Argument,True,3
+setSecurityMode,Assignment,True,1
+setSecurityMode,Comment,False,0
+setSecurityMode,Conditional Block,False,0
+setSecurityMode,Conditional Statement,True,5
+setSecurityMode,Exception Handling,True,6
+setSecurityMode,External Class,True,1
+setSecurityMode,Externally Defined Variable Or Function,True,2
+setSecurityMode,Method Call,True,2
+setSecurityMode,Function/Method Declaration,True,3
+setSecurityMode,Index Operation,False,0
+setSecurityMode,Literal,False,0
+setSecurityMode,Loop,False,0
+setSecurityMode,Operation,False,0
+setSecurityMode,Operator,False,0
+setSecurityMode,Parameter,True,4
+setSecurityMode,Return,True,2
+setSecurityMode,Variable,True,1
+setSecurityMode,Variable Declaration,False,0
+setUpMrj,Argument,True,6
+setUpMrj,Assignment,True,4
+setUpMrj,Comment,False,0
+setUpMrj,Conditional Block,False,0
+setUpMrj,Conditional Statement,True,5
+setUpMrj,Exception Handling,True,2
+setUpMrj,External Class,True,5
+setUpMrj,Externally Defined Variable Or Function,True,4
+setUpMrj,Method Call,True,2
+setUpMrj,Function/Method Declaration,True,3
+setUpMrj,Index Operation,False,0
+setUpMrj,Literal,False,0
+setUpMrj,Loop,False,0
+setUpMrj,Operation,False,0
+setUpMrj,Operator,False,0
+setUpMrj,Parameter,True,2
+setUpMrj,Return,True,1
+setUpMrj,Variable,False,0
+setUpMrj,Variable Declaration,False,0
+showLatestPlan,Argument,True,3
+showLatestPlan,Assignment,True,3
+showLatestPlan,Comment,True,1
+showLatestPlan,Conditional Block,False,0
+showLatestPlan,Conditional Statement,False,0
+showLatestPlan,Exception Handling,True,2
+showLatestPlan,External Class,True,1
+showLatestPlan,Externally Defined Variable Or Function,True,2
+showLatestPlan,Method Call,True,2
+showLatestPlan,Function/Method Declaration,True,3
+showLatestPlan,Index Operation,False,0
+showLatestPlan,Literal,False,0
+showLatestPlan,Loop,False,0
+showLatestPlan,Operation,False,0
+showLatestPlan,Operator,False,0
+showLatestPlan,Parameter,True,2
+showLatestPlan,Return,True,4
+showLatestPlan,Variable,True,1
+showLatestPlan,Variable Declaration,True,17
+store,Argument,True,5
+store,Assignment,False,0
+store,Comment,False,0
+store,Conditional Block,False,0
+store,Conditional Statement,False,0
+store,Exception Handling,True,2
+store,External Class,True,1
+store,Externally Defined Variable Or Function,True,3
+store,Method Call,True,4
+store,Function/Method Declaration,True,3
+store,Index Operation,False,0
+store,Literal,False,0
+store,Loop,False,0
+store,Operation,False,0
+store,Operator,False,0
+store,Parameter,True,4
+store,Return,False,0
+store,Variable,False,0
+store,Variable Declaration,True,6
+swapItems,Argument,False,0
+swapItems,Assignment,False,0
+swapItems,Comment,False,0
+swapItems,Conditional Block,True,14
+swapItems,Conditional Statement,True,18
+swapItems,Exception Handling,False,0
+swapItems,External Class,False,0
+swapItems,Externally Defined Variable Or Function,False,0
+swapItems,Method Call,False,0
+swapItems,Function/Method Declaration,True,3
+swapItems,Index Operation,False,0
+swapItems,Literal,False,0
+swapItems,Loop,False,0
+swapItems,Operation,False,0
+swapItems,Operator,False,0
+swapItems,Parameter,True,4
+swapItems,Return,False,0
+swapItems,Variable,False,0
+swapItems,Variable Declaration,False,0
+testCookieGreaterThan,Argument,True,14
+testCookieGreaterThan,Assignment,False,0
+testCookieGreaterThan,Comment,False,0
+testCookieGreaterThan,Conditional Block,False,0
+testCookieGreaterThan,Conditional Statement,False,0
+testCookieGreaterThan,Exception Handling,True,3
+testCookieGreaterThan,External Class,False,0
+testCookieGreaterThan,Externally Defined Variable Or Function,False,0
+testCookieGreaterThan,Method Call,True,4
+testCookieGreaterThan,Function/Method Declaration,True,3
+testCookieGreaterThan,Index Operation,False,0
+testCookieGreaterThan,Literal,False,0
+testCookieGreaterThan,Loop,False,0
+testCookieGreaterThan,Operation,False,0
+testCookieGreaterThan,Operator,False,0
+testCookieGreaterThan,Parameter,False,0
+testCookieGreaterThan,Return,False,0
+testCookieGreaterThan,Variable,True,3
+testCookieGreaterThan,Variable Declaration,True,5
+testGetEmail,Argument,True,3
+testGetEmail,Assignment,False,0
+testGetEmail,Comment,True,2
+testGetEmail,Conditional Block,False,0
+testGetEmail,Conditional Statement,False,0
+testGetEmail,Exception Handling,False,0
+testGetEmail,External Class,True,1
+testGetEmail,Externally Defined Variable Or Function,False,0
+testGetEmail,Method Call,True,3
+testGetEmail,Function/Method Declaration,True,3
+testGetEmail,Index Operation,False,0
+testGetEmail,Literal,False,0
+testGetEmail,Loop,False,0
+testGetEmail,Operation,False,0
+testGetEmail,Operator,False,0
+testGetEmail,Parameter,False,0
+testGetEmail,Return,False,0
+testGetEmail,Variable,False,0
+testGetEmail,Variable Declaration,True,9
+testInvoke,Argument,True,11
+testInvoke,Assignment,False,0
+testInvoke,Comment,False,0
+testInvoke,Conditional Block,False,0
+testInvoke,Conditional Statement,False,0
+testInvoke,Exception Handling,True,2
+testInvoke,External Class,False,0
+testInvoke,Externally Defined Variable Or Function,True,4
+testInvoke,Method Call,True,5
+testInvoke,Function/Method Declaration,True,3
+testInvoke,Index Operation,False,0
+testInvoke,Literal,False,0
+testInvoke,Loop,False,0
+testInvoke,Operation,False,0
+testInvoke,Operator,False,0
+testInvoke,Parameter,False,0
+testInvoke,Return,False,0
+testInvoke,Variable,False,0
+testInvoke,Variable Declaration,True,9
+testMoveRFWithNullContainer,Argument,True,6
+testMoveRFWithNullContainer,Assignment,False,0
+testMoveRFWithNullContainer,Comment,False,0
+testMoveRFWithNullContainer,Conditional Block,False,0
+testMoveRFWithNullContainer,Conditional Statement,False,0
+testMoveRFWithNullContainer,Exception Handling,True,4
+testMoveRFWithNullContainer,External Class,False,0
+testMoveRFWithNullContainer,Externally Defined Variable Or Function,False,0
+testMoveRFWithNullContainer,Method Call,True,2
+testMoveRFWithNullContainer,Function/Method Declaration,True,3
+testMoveRFWithNullContainer,Index Operation,False,0
+testMoveRFWithNullContainer,Literal,True,1
+testMoveRFWithNullContainer,Loop,False,0
+testMoveRFWithNullContainer,Operation,False,0
+testMoveRFWithNullContainer,Operator,False,0
+testMoveRFWithNullContainer,Parameter,True,2
+testMoveRFWithNullContainer,Return,True,1
+testMoveRFWithNullContainer,Variable,True,1
+testMoveRFWithNullContainer,Variable Declaration,True,5
+testNegativeParseCases,Argument,False,0
+testNegativeParseCases,Assignment,False,0
+testNegativeParseCases,Comment,True,2
+testNegativeParseCases,Conditional Block,False,0
+testNegativeParseCases,Conditional Statement,True,4
+testNegativeParseCases,Exception Handling,False,0
+testNegativeParseCases,External Class,False,0
+testNegativeParseCases,Externally Defined Variable Or Function,True,2
+testNegativeParseCases,Method Call,False,0
+testNegativeParseCases,Function/Method Declaration,True,3
+testNegativeParseCases,Index Operation,False,0
+testNegativeParseCases,Literal,True,1
+testNegativeParseCases,Loop,True,10
+testNegativeParseCases,Operation,False,0
+testNegativeParseCases,Operator,False,0
+testNegativeParseCases,Parameter,False,0
+testNegativeParseCases,Return,False,0
+testNegativeParseCases,Variable,False,0
+testNegativeParseCases,Variable Declaration,False,0
+testOneTwoThreeCreateCycle,Argument,True,21
+testOneTwoThreeCreateCycle,Assignment,False,0
+testOneTwoThreeCreateCycle,Comment,False,0
+testOneTwoThreeCreateCycle,Conditional Block,False,0
+testOneTwoThreeCreateCycle,Conditional Statement,False,0
+testOneTwoThreeCreateCycle,Exception Handling,True,2
+testOneTwoThreeCreateCycle,External Class,False,0
+testOneTwoThreeCreateCycle,Externally Defined Variable Or Function,False,0
+testOneTwoThreeCreateCycle,Method Call,True,10
+testOneTwoThreeCreateCycle,Function/Method Declaration,True,3
+testOneTwoThreeCreateCycle,Index Operation,False,0
+testOneTwoThreeCreateCycle,Literal,False,0
+testOneTwoThreeCreateCycle,Loop,False,0
+testOneTwoThreeCreateCycle,Operation,False,0
+testOneTwoThreeCreateCycle,Operator,False,0
+testOneTwoThreeCreateCycle,Parameter,False,0
+testOneTwoThreeCreateCycle,Return,False,0
+testOneTwoThreeCreateCycle,Variable,True,3
+testOneTwoThreeCreateCycle,Variable Declaration,True,15
+testSetExample,Argument,True,5
+testSetExample,Assignment,False,0
+testSetExample,Comment,False,0
+testSetExample,Conditional Block,False,0
+testSetExample,Conditional Statement,False,0
+testSetExample,Exception Handling,False,0
+testSetExample,External Class,True,1
+testSetExample,Externally Defined Variable Or Function,True,3
+testSetExample,Method Call,True,4
+testSetExample,Function/Method Declaration,True,3
+testSetExample,Index Operation,False,0
+testSetExample,Literal,False,0
+testSetExample,Loop,False,0
+testSetExample,Operation,True,4
+testSetExample,Operator,False,0
+testSetExample,Parameter,False,0
+testSetExample,Return,False,0
+testSetExample,Variable,False,0
+testSetExample,Variable Declaration,True,3
+testSetWelcomeMsg,Argument,True,2
+testSetWelcomeMsg,Assignment,False,0
+testSetWelcomeMsg,Comment,True,1
+testSetWelcomeMsg,Conditional Block,False,0
+testSetWelcomeMsg,Conditional Statement,False,0
+testSetWelcomeMsg,Exception Handling,False,0
+testSetWelcomeMsg,External Class,True,1
+testSetWelcomeMsg,Externally Defined Variable Or Function,False,0
+testSetWelcomeMsg,Method Call,True,4
+testSetWelcomeMsg,Function/Method Declaration,True,3
+testSetWelcomeMsg,Index Operation,False,0
+testSetWelcomeMsg,Literal,True,1
+testSetWelcomeMsg,Loop,False,0
+testSetWelcomeMsg,Operation,False,0
+testSetWelcomeMsg,Operator,False,0
+testSetWelcomeMsg,Parameter,False,0
+testSetWelcomeMsg,Return,False,0
+testSetWelcomeMsg,Variable,True,1
+testSetWelcomeMsg,Variable Declaration,True,9
+testValidateSeparationCount,Argument,True,5
+testValidateSeparationCount,Assignment,False,0
+testValidateSeparationCount,Comment,True,2
+testValidateSeparationCount,Conditional Block,False,0
+testValidateSeparationCount,Conditional Statement,False,0
+testValidateSeparationCount,Exception Handling,True,4
+testValidateSeparationCount,External Class,True,4
+testValidateSeparationCount,Externally Defined Variable Or Function,False,0
+testValidateSeparationCount,Method Call,True,6
+testValidateSeparationCount,Function/Method Declaration,True,3
+testValidateSeparationCount,Index Operation,False,0
+testValidateSeparationCount,Literal,False,0
+testValidateSeparationCount,Loop,False,0
+testValidateSeparationCount,Operation,False,0
+testValidateSeparationCount,Operator,False,0
+testValidateSeparationCount,Parameter,True,4
+testValidateSeparationCount,Return,False,0
+testValidateSeparationCount,Variable,False,0
+testValidateSeparationCount,Variable Declaration,False,0
+toString,Argument,True,12
+toString,Assignment,False,0
+toString,Comment,False,0
+toString,Conditional Block,True,3
+toString,Conditional Statement,True,8
+toString,Exception Handling,False,0
+toString,External Class,False,0
+toString,Externally Defined Variable Or Function,False,0
+toString,Method Call,True,6
+toString,Function/Method Declaration,True,3
+toString,Index Operation,False,0
+toString,Literal,False,0
+toString,Loop,False,0
+toString,Operation,False,0
+toString,Operator,False,0
+toString,Parameter,False,0
+toString,Return,True,3
+toString,Variable,True,6
+toString,Variable Declaration,True,5
+updateGain,Argument,False,0
+updateGain,Assignment,False,0
+updateGain,Comment,False,0
+updateGain,Conditional Block,False,0
+updateGain,Conditional Statement,True,4
+updateGain,Exception Handling,False,0
+updateGain,External Class,False,0
+updateGain,Externally Defined Variable Or Function,False,0
+updateGain,Method Call,False,0
+updateGain,Function/Method Declaration,True,3
+updateGain,Index Operation,False,0
+updateGain,Literal,False,0
+updateGain,Loop,True,11
+updateGain,Operation,False,0
+updateGain,Operator,False,0
+updateGain,Parameter,False,0
+updateGain,Return,False,0
+updateGain,Variable,False,0
+updateGain,Variable Declaration,True,19
+updateSchema,Argument,True,12
+updateSchema,Assignment,False,0
+updateSchema,Comment,False,0
+updateSchema,Conditional Block,False,0
+updateSchema,Conditional Statement,False,0
+updateSchema,Exception Handling,True,2
+updateSchema,External Class,True,1
+updateSchema,Externally Defined Variable Or Function,True,2
+updateSchema,Method Call,True,1
+updateSchema,Function/Method Declaration,True,3
+updateSchema,Index Operation,False,0
+updateSchema,Literal,False,0
+updateSchema,Loop,False,0
+updateSchema,Operation,False,0
+updateSchema,Operator,False,0
+updateSchema,Parameter,True,6
+updateSchema,Return,False,0
+updateSchema,Variable,False,0
+updateSchema,Variable Declaration,False,0
+visitRetStmt,Argument,True,6
+visitRetStmt,Assignment,False,0
+visitRetStmt,Comment,False,0
+visitRetStmt,Conditional Block,False,0
+visitRetStmt,Conditional Statement,True,2
+visitRetStmt,Exception Handling,False,0
+visitRetStmt,External Class,False,0
+visitRetStmt,Externally Defined Variable Or Function,True,2
+visitRetStmt,Method Call,True,1
+visitRetStmt,Function/Method Declaration,True,3
+visitRetStmt,Index Operation,False,0
+visitRetStmt,Literal,False,0
+visitRetStmt,Loop,True,11
+visitRetStmt,Operation,False,0
+visitRetStmt,Operator,False,0
+visitRetStmt,Parameter,True,2
+visitRetStmt,Return,False,0
+visitRetStmt,Variable,True,1
+visitRetStmt,Variable Declaration,True,12

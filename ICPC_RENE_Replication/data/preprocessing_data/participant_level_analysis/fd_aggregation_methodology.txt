@@ -1,0 +1,24 @@
+Mean fixation-duration aggregation comparison
+
+Scope and source verification
+- Fixed analysis cohort: 629 Participant × Method rows; 27 participants. Both participant estimates use the same cohort methods with total method FC > 0 and a defined method MeanFD. Methods with FC=0 have undefined method MeanFD and contribute to neither mean. NumberOfMethods reports all cohort methods; MethodsWithDefinedFD shows the number entering the equal-weight mean.
+- The token-level *_fd.csv tables contain per-token duration values; zero-FC tokens have FD=0 in those files. That zero is a storage convention for no recorded fixation duration, not a measured zero-duration fixation. The token MeanFD value is interpreted as average recorded fixation duration for that token where FC>0.
+- The legacy calculation in fixationCountAndDuration.py accumulates fixation-episode durations using successive function_id time differences and applies calculate_mean_fixation, which returns the arithmetic mean of recorded episodes (or 0 when no episodes were accumulated). This describes the legacy routine; however, that script is stale and its current main writes a pickle, not the current per-method *_fd.csv tables, so the exact producer/provenance of every saved token value cannot be conclusively certified from the available code.
+- The current reconstructed method-level MeanFD calculation is sum(token FC × token MeanFD) / sum(token FC), across tokens; it is undefined when total method FC=0. I independently recalculated this from the source *_fc.csv and *_fd.csv files and matched all 629 cohort method-level values exactly within numerical tolerance.
+- Thus method MeanFD is a fixation-count-weighted aggregation of token means. It represents the average of recorded fixation durations implied by those token means and counts, if the token-level source values are faithful; it is not the simple mean across token means. The historical aggregate_fixation_data function merely sums token FD columns and is not the method MeanFD used here.
+
+Participant comparison (all paired estimates defined: N=27)
+- Equal-weighted method average: mean=0.038368129, SD=0.0067228464.
+- FC-weighted average across methods: mean=0.038173478, SD=0.006590431.
+- Pearson r=0.954845, p=1.09617e-14; Spearman rho=0.936508, p=7.02461e-13.
+- Maximum absolute participant-level difference (weighted minus equal)=0.0073174652.
+- Spearman rank correlation rho=0.937; maximum absolute rank shift=10.0 places; participants shifted by at least 3 ranks=4 of 27. No participant was removed.
+- Undefined participant estimates: equal-weighted=0; FC-weighted=0; undefined under either=0.
+- The calculated FC-weighted result matches the existing MeanFixationDuration_Weighted in the final dataset for all participants. No dataset values were changed.
+
+Interpretation and recommendation
+- Equal weighting answers: what is this participant's typical method-level MeanFD across methods where at least one fixation was recorded? Every eligible method contributes equally, regardless of its fixation count.
+- FC weighting answers: what is the average duration across the participant's recorded fixations, as represented by method MeanFD and fixation counts? Methods with more recorded fixations receive more weight; tasks that elicit more recorded fixations therefore influence this estimate more.
+- Neither is universally preferable. For a participant-level outcome formed as the mean quality across methods, the equal-weighted method mean is the better-aligned primary summary if the research estimand is a participant's typical method-level fixation duration. Report the FC-weighted mean as a distinct sensitivity/alternative estimand if the question is average duration per recorded fixation. Do not treat them as interchangeable.
+- This comparison concerns overall MeanFD only. Participant 310's semantic Parameter FD remains undefined: category present with zero Parameter FC means no recorded fixation duration. No NA was imputed or changed.
+- No regression, model, graph, or unrelated analysis was run. Existing datasets and model outputs were not modified.

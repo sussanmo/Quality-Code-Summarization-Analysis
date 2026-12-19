@@ -1,0 +1,28 @@
+Participant,Method,Accuracy,MissingInformation,UnnecessaryInformation,Readability,AggregateQuality,AttentionSwitch_functiondeclaration,AttentionSwitch_parameter,AttentionSwitch_exceptionhandling,AttentionSwitch_variabledeclaration,AttentionSwitch_loop,AttentionSwitch_variable,AttentionSwitch_conditionalstatement,AttentionSwitch_externalclass,AttentionSwitch_functioncall,AttentionSwitch_argument,AttentionSwitch_return,AttentionSwitch_conditionalblock,AttentionSwitch_comment,AttentionSwitch_operator,AttentionSwitch_externallydefinedvariableorfunction,AttentionSwitch_literal,AttentionSwitch_assignment,AttentionSwitch_operation,GazeStatus,MappingReason
+312,getJSplitPane_39233258,4.5,4.0,1.5,4.0,3.0,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+312,swapItems_36634895,4.0,2.0,3.0,4.5,3.5,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+312,testNegativeParseCases_31696447,4.0,3.0,2.0,4.0,3.0,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+312,equals_10222579,4.0,2.0,1.5,2.0,2.5,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+312,getUserNameFromCookie_1694531,4.0,4.0,2.0,4.0,2.0,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+312,print_7957602,3.0,4.0,2.0,4.5,1.5,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+168,test_10_bug2689872_19498280,3.0,4.0,2.0,3.0,0.0,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+186,clearFieldersFromField_45147874,4.5,4.0,1.5,4.0,3.0,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+186,liesBetween_39299426,4.0,1.5,4.0,2.0,0.5,,,,,,,,,,,,,,,,,,,no_recognized_semantic_aois,"A gaze file was found, but it contained no AOIs mapped to a recognized semantic category."
+186,compareTo_17121898,4.0,4.0,2.0,4.0,2.0,,,,,,,,,,,,,,,,,,,no_recognized_semantic_aois,"A gaze file was found, but it contained no AOIs mapped to a recognized semantic category."
+186,equals_10222579,4.0,4.0,1.5,4.0,2.5,,,,,,,,,,,,,,,,,,,no_recognized_semantic_aois,"A gaze file was found, but it contained no AOIs mapped to a recognized semantic category."
+186,abstractMatrix3D_12723449,4.0,4.0,2.0,4.0,2.0,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+316,actionPerformed_12725774,3.0,4.5,2.0,4.0,0.5,,,,,,,,,,,,,,,,,,,no_recognized_semantic_aois,"A gaze file was found, but it contained no AOIs mapped to a recognized semantic category."
+106,testSetExample_50891793,3.0,4.0,2.0,4.0,1.0,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+106,test_10_bug2689872_19498280,2.0,5.0,2.0,4.0,-1.0,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+166,getBackCommand2_29601536,1.0,4.0,3.0,2.0,-4.0,,,,,,,,,,,,,,,,,,,ambiguous_roster_method,Multiple roster records resolve to the same participant-method gaze-file name.
+166,getBackCommand2_40865212,3.0,4.0,1.5,4.0,1.5,,,,,,,,,,,,,,,,,,,ambiguous_roster_method,Multiple roster records resolve to the same participant-method gaze-file name.
+122,appendDeclarations_36405409,4.5,4.0,3.0,4.0,1.5,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+122,addRotation_23014476,4.0,3.0,2.0,3.0,2.0,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+122,updateGain_26215341,4.0,4.0,2.0,4.0,2.0,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+122,testInvoke_39233866,4.0,2.0,3.0,3.0,2.0,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+122,getBackCommand2_29601536,4.0,4.0,1.0,4.0,3.0,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+311,test_10_bug2689872_19498280,4.0,4.0,2.0,3.0,1.0,,,,,,,,,,,,,,,,,,,gaze_file_not_found,No matching participant-method annotated gaze file was found.
+310,go_14477536,3.0,4.0,1.5,3.0,0.5,,,,,,,,,,,,,,,,,,,no_recognized_semantic_aois,"A gaze file was found, but it contained no AOIs mapped to a recognized semantic category."
+310,updateSchema_4627680,4.0,4.0,1.5,4.0,2.5,,,,,,,,,,,,,,,,,,,no_recognized_semantic_aois,"A gaze file was found, but it contained no AOIs mapped to a recognized semantic category."
+310,handleHalt_19682824,4.0,2.0,2.0,4.0,4.0,,,,,,,,,,,,,,,,,,,no_recognized_semantic_aois,"A gaze file was found, but it contained no AOIs mapped to a recognized semantic category."
+310,messageSent_19413001,4.0,2.0,2.0,4.0,4.0,,,,,,,,,,,,,,,,,,,no_recognized_semantic_aois,"A gaze file was found, but it contained no AOIs mapped to a recognized semantic category."

@@ -1,0 +1,8 @@
+Variable,Level,N,Percent,Mean,SD,Median,Q1,Q3,Min,Max
+Gender,Female,8,29.62962962962963,,,,,,,
+Gender,Male,19,70.37037037037037,,,,,,,
+Education,Graduate,10,37.03703703703704,,,,,,,
+Education,Undergraduate,12,44.44444444444444,,,,,,,
+Education,Unverified G/G1/G2,5,18.51851851851852,,,,,,,
+Programming experience (years),Summary,27,,6.148148148148148,3.2309048947232166,5.0,4.0,8.0,1.0,14.0
+Java experience (units unverified),Summary,27,,2.537037037037037,1.3931558386925675,2.5,1.0,3.5,1.0,5.0

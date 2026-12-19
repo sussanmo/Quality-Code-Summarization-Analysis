@@ -1,0 +1,2 @@
+"Comparison","NullN","FullN","NullAIC","FullAIC","NullLogLik","FullLogLik","Chisq","DF","p","InterceptOnlyOLSAIC","InterceptOnlyOLSLogLik"
+"Full versus null, ML likelihood-ratio test",629,629,2770.75488058055,2768.06312780401,-1381.37744029027,-1376.03156390201,10.6917527765372,4,0.0302556851299967,2923.28580297537,-1459.64290148769

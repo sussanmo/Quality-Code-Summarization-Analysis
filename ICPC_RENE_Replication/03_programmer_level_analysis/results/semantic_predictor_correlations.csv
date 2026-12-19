@@ -1,0 +1,193 @@
+Model,Category1,Category2,Pearson
+Semantic Fixation Count,Function/Method Declaration,Function/Method Declaration,1.0
+Semantic Fixation Count,Function/Method Declaration,Conditional Statement,-0.3385586960056705
+Semantic Fixation Count,Function/Method Declaration,Parameter,0.4175817054673441
+Semantic Fixation Count,Function/Method Declaration,Variable Declaration,0.2444149403715956
+Semantic Fixation Count,Function/Method Declaration,Argument,-0.48975547042996803
+Semantic Fixation Count,Function/Method Declaration,Loop,-0.6954229574186842
+Semantic Fixation Count,Function/Method Declaration,Method Call,-0.5677835699000949
+Semantic Fixation Count,Function/Method Declaration,Conditional Block,-0.8752439165972551
+Semantic Fixation Count,Conditional Statement,Function/Method Declaration,-0.3385586960056705
+Semantic Fixation Count,Conditional Statement,Conditional Statement,1.0
+Semantic Fixation Count,Conditional Statement,Parameter,-0.20637842827919092
+Semantic Fixation Count,Conditional Statement,Variable Declaration,0.08054969963545175
+Semantic Fixation Count,Conditional Statement,Argument,0.21075577579448196
+Semantic Fixation Count,Conditional Statement,Loop,-0.008795340167313839
+Semantic Fixation Count,Conditional Statement,Method Call,-0.2048677934430916
+Semantic Fixation Count,Conditional Statement,Conditional Block,0.16463187819248068
+Semantic Fixation Count,Parameter,Function/Method Declaration,0.4175817054673441
+Semantic Fixation Count,Parameter,Conditional Statement,-0.20637842827919092
+Semantic Fixation Count,Parameter,Parameter,1.0
+Semantic Fixation Count,Parameter,Variable Declaration,-0.3184418583425548
+Semantic Fixation Count,Parameter,Argument,-0.11150250736327912
+Semantic Fixation Count,Parameter,Loop,-0.19736939126408007
+Semantic Fixation Count,Parameter,Method Call,-0.009011735878831693
+Semantic Fixation Count,Parameter,Conditional Block,-0.37709890227866083
+Semantic Fixation Count,Variable Declaration,Function/Method Declaration,0.2444149403715956
+Semantic Fixation Count,Variable Declaration,Conditional Statement,0.08054969963545175
+Semantic Fixation Count,Variable Declaration,Parameter,-0.3184418583425548
+Semantic Fixation Count,Variable Declaration,Variable Declaration,1.0
+Semantic Fixation Count,Variable Declaration,Argument,-0.15931802314880522
+Semantic Fixation Count,Variable Declaration,Loop,-0.45257306210295933
+Semantic Fixation Count,Variable Declaration,Method Call,-0.3176137088116823
+Semantic Fixation Count,Variable Declaration,Conditional Block,-0.17451512011312978
+Semantic Fixation Count,Argument,Function/Method Declaration,-0.48975547042996803
+Semantic Fixation Count,Argument,Conditional Statement,0.21075577579448196
+Semantic Fixation Count,Argument,Parameter,-0.11150250736327912
+Semantic Fixation Count,Argument,Variable Declaration,-0.15931802314880522
+Semantic Fixation Count,Argument,Argument,1.0
+Semantic Fixation Count,Argument,Loop,0.22804899289970035
+Semantic Fixation Count,Argument,Method Call,0.20021022476851327
+Semantic Fixation Count,Argument,Conditional Block,0.4764318520920602
+Semantic Fixation Count,Loop,Function/Method Declaration,-0.6954229574186842
+Semantic Fixation Count,Loop,Conditional Statement,-0.008795340167313839
+Semantic Fixation Count,Loop,Parameter,-0.19736939126408007
+Semantic Fixation Count,Loop,Variable Declaration,-0.45257306210295933
+Semantic Fixation Count,Loop,Argument,0.22804899289970035
+Semantic Fixation Count,Loop,Loop,1.0
+Semantic Fixation Count,Loop,Method Call,0.6421354680624021
+Semantic Fixation Count,Loop,Conditional Block,0.6492776467798638
+Semantic Fixation Count,Method Call,Function/Method Declaration,-0.5677835699000949
+Semantic Fixation Count,Method Call,Conditional Statement,-0.2048677934430916
+Semantic Fixation Count,Method Call,Parameter,-0.009011735878831693
+Semantic Fixation Count,Method Call,Variable Declaration,-0.3176137088116823
+Semantic Fixation Count,Method Call,Argument,0.20021022476851327
+Semantic Fixation Count,Method Call,Loop,0.6421354680624021
+Semantic Fixation Count,Method Call,Method Call,1.0
+Semantic Fixation Count,Method Call,Conditional Block,0.5706426685408799
+Semantic Fixation Count,Conditional Block,Function/Method Declaration,-0.8752439165972551
+Semantic Fixation Count,Conditional Block,Conditional Statement,0.16463187819248068
+Semantic Fixation Count,Conditional Block,Parameter,-0.37709890227866083
+Semantic Fixation Count,Conditional Block,Variable Declaration,-0.17451512011312978
+Semantic Fixation Count,Conditional Block,Argument,0.4764318520920602
+Semantic Fixation Count,Conditional Block,Loop,0.6492776467798638
+Semantic Fixation Count,Conditional Block,Method Call,0.5706426685408799
+Semantic Fixation Count,Conditional Block,Conditional Block,1.0
+Semantic Fixation Duration,Function/Method Declaration,Function/Method Declaration,1.0
+Semantic Fixation Duration,Function/Method Declaration,Conditional Statement,0.7370930518138518
+Semantic Fixation Duration,Function/Method Declaration,Parameter,0.83350635580615
+Semantic Fixation Duration,Function/Method Declaration,Variable Declaration,0.7451729372295429
+Semantic Fixation Duration,Function/Method Declaration,Argument,0.41436887299806335
+Semantic Fixation Duration,Function/Method Declaration,Loop,0.6652340133766897
+Semantic Fixation Duration,Function/Method Declaration,Method Call,0.4601379166687715
+Semantic Fixation Duration,Function/Method Declaration,Conditional Block,0.6948277062795392
+Semantic Fixation Duration,Conditional Statement,Function/Method Declaration,0.7370930518138518
+Semantic Fixation Duration,Conditional Statement,Conditional Statement,1.0
+Semantic Fixation Duration,Conditional Statement,Parameter,0.7766735950824405
+Semantic Fixation Duration,Conditional Statement,Variable Declaration,0.8599648393243376
+Semantic Fixation Duration,Conditional Statement,Argument,0.6758026912305882
+Semantic Fixation Duration,Conditional Statement,Loop,0.7573075585386897
+Semantic Fixation Duration,Conditional Statement,Method Call,0.6545699155122429
+Semantic Fixation Duration,Conditional Statement,Conditional Block,0.8963156916323953
+Semantic Fixation Duration,Parameter,Function/Method Declaration,0.83350635580615
+Semantic Fixation Duration,Parameter,Conditional Statement,0.7766735950824405
+Semantic Fixation Duration,Parameter,Parameter,1.0
+Semantic Fixation Duration,Parameter,Variable Declaration,0.6630337599221812
+Semantic Fixation Duration,Parameter,Argument,0.40796837437682165
+Semantic Fixation Duration,Parameter,Loop,0.6149290716414221
+Semantic Fixation Duration,Parameter,Method Call,0.349312813051538
+Semantic Fixation Duration,Parameter,Conditional Block,0.6461207215433107
+Semantic Fixation Duration,Variable Declaration,Function/Method Declaration,0.7451729372295429
+Semantic Fixation Duration,Variable Declaration,Conditional Statement,0.8599648393243376
+Semantic Fixation Duration,Variable Declaration,Parameter,0.6630337599221812
+Semantic Fixation Duration,Variable Declaration,Variable Declaration,1.0
+Semantic Fixation Duration,Variable Declaration,Argument,0.6174078884583761
+Semantic Fixation Duration,Variable Declaration,Loop,0.7077439072242176
+Semantic Fixation Duration,Variable Declaration,Method Call,0.7841171053743589
+Semantic Fixation Duration,Variable Declaration,Conditional Block,0.8328785737531964
+Semantic Fixation Duration,Argument,Function/Method Declaration,0.41436887299806335
+Semantic Fixation Duration,Argument,Conditional Statement,0.6758026912305882
+Semantic Fixation Duration,Argument,Parameter,0.40796837437682165
+Semantic Fixation Duration,Argument,Variable Declaration,0.6174078884583761
+Semantic Fixation Duration,Argument,Argument,1.0
+Semantic Fixation Duration,Argument,Loop,0.6106449167022437
+Semantic Fixation Duration,Argument,Method Call,0.5846620005586983
+Semantic Fixation Duration,Argument,Conditional Block,0.7217421804367953
+Semantic Fixation Duration,Loop,Function/Method Declaration,0.6652340133766897
+Semantic Fixation Duration,Loop,Conditional Statement,0.7573075585386897
+Semantic Fixation Duration,Loop,Parameter,0.6149290716414221
+Semantic Fixation Duration,Loop,Variable Declaration,0.7077439072242176
+Semantic Fixation Duration,Loop,Argument,0.6106449167022437
+Semantic Fixation Duration,Loop,Loop,1.0
+Semantic Fixation Duration,Loop,Method Call,0.627864802210184
+Semantic Fixation Duration,Loop,Conditional Block,0.7780399665757726
+Semantic Fixation Duration,Method Call,Function/Method Declaration,0.4601379166687715
+Semantic Fixation Duration,Method Call,Conditional Statement,0.6545699155122429
+Semantic Fixation Duration,Method Call,Parameter,0.349312813051538
+Semantic Fixation Duration,Method Call,Variable Declaration,0.7841171053743589
+Semantic Fixation Duration,Method Call,Argument,0.5846620005586983
+Semantic Fixation Duration,Method Call,Loop,0.627864802210184
+Semantic Fixation Duration,Method Call,Method Call,1.0
+Semantic Fixation Duration,Method Call,Conditional Block,0.7431636623451261
+Semantic Fixation Duration,Conditional Block,Function/Method Declaration,0.6948277062795392
+Semantic Fixation Duration,Conditional Block,Conditional Statement,0.8963156916323953
+Semantic Fixation Duration,Conditional Block,Parameter,0.6461207215433107
+Semantic Fixation Duration,Conditional Block,Variable Declaration,0.8328785737531964
+Semantic Fixation Duration,Conditional Block,Argument,0.7217421804367953
+Semantic Fixation Duration,Conditional Block,Loop,0.7780399665757726
+Semantic Fixation Duration,Conditional Block,Method Call,0.7431636623451261
+Semantic Fixation Duration,Conditional Block,Conditional Block,1.0
+Semantic Attention Switches,Function/Method Declaration,Function/Method Declaration,1.0
+Semantic Attention Switches,Function/Method Declaration,Conditional Statement,-0.09378392999368294
+Semantic Attention Switches,Function/Method Declaration,Parameter,0.6185333374682986
+Semantic Attention Switches,Function/Method Declaration,Variable Declaration,0.5508811034023542
+Semantic Attention Switches,Function/Method Declaration,Argument,-0.5440718809994836
+Semantic Attention Switches,Function/Method Declaration,Loop,-0.19462284640161465
+Semantic Attention Switches,Function/Method Declaration,Method Call,-0.39983422708026034
+Semantic Attention Switches,Function/Method Declaration,Conditional Block,-0.1509763334018981
+Semantic Attention Switches,Conditional Statement,Function/Method Declaration,-0.09378392999368294
+Semantic Attention Switches,Conditional Statement,Conditional Statement,1.0
+Semantic Attention Switches,Conditional Statement,Parameter,-0.06639955913734162
+Semantic Attention Switches,Conditional Statement,Variable Declaration,0.0611221732545711
+Semantic Attention Switches,Conditional Statement,Argument,0.0005614520370690797
+Semantic Attention Switches,Conditional Statement,Loop,0.5440852802984459
+Semantic Attention Switches,Conditional Statement,Method Call,-0.43646742722357956
+Semantic Attention Switches,Conditional Statement,Conditional Block,0.1505293022894174
+Semantic Attention Switches,Parameter,Function/Method Declaration,0.6185333374682986
+Semantic Attention Switches,Parameter,Conditional Statement,-0.06639955913734162
+Semantic Attention Switches,Parameter,Parameter,1.0
+Semantic Attention Switches,Parameter,Variable Declaration,0.2666336622827724
+Semantic Attention Switches,Parameter,Argument,-0.23375508252591262
+Semantic Attention Switches,Parameter,Loop,-0.3084671493196
+Semantic Attention Switches,Parameter,Method Call,-0.19937110430034527
+Semantic Attention Switches,Parameter,Conditional Block,0.08828464609513408
+Semantic Attention Switches,Variable Declaration,Function/Method Declaration,0.5508811034023542
+Semantic Attention Switches,Variable Declaration,Conditional Statement,0.0611221732545711
+Semantic Attention Switches,Variable Declaration,Parameter,0.2666336622827724
+Semantic Attention Switches,Variable Declaration,Variable Declaration,1.0
+Semantic Attention Switches,Variable Declaration,Argument,-0.24222551497526995
+Semantic Attention Switches,Variable Declaration,Loop,-0.13207840793201214
+Semantic Attention Switches,Variable Declaration,Method Call,-0.43570270083247525
+Semantic Attention Switches,Variable Declaration,Conditional Block,0.17284221949483097
+Semantic Attention Switches,Argument,Function/Method Declaration,-0.5440718809994836
+Semantic Attention Switches,Argument,Conditional Statement,0.0005614520370690797
+Semantic Attention Switches,Argument,Parameter,-0.23375508252591262
+Semantic Attention Switches,Argument,Variable Declaration,-0.24222551497526995
+Semantic Attention Switches,Argument,Argument,1.0
+Semantic Attention Switches,Argument,Loop,0.12651116715739077
+Semantic Attention Switches,Argument,Method Call,0.35612330562412425
+Semantic Attention Switches,Argument,Conditional Block,0.40078307447491796
+Semantic Attention Switches,Loop,Function/Method Declaration,-0.19462284640161465
+Semantic Attention Switches,Loop,Conditional Statement,0.5440852802984459
+Semantic Attention Switches,Loop,Parameter,-0.3084671493196
+Semantic Attention Switches,Loop,Variable Declaration,-0.13207840793201214
+Semantic Attention Switches,Loop,Argument,0.12651116715739077
+Semantic Attention Switches,Loop,Loop,1.0
+Semantic Attention Switches,Loop,Method Call,-0.0038924077997713087
+Semantic Attention Switches,Loop,Conditional Block,-0.10220699892293426
+Semantic Attention Switches,Method Call,Function/Method Declaration,-0.39983422708026034
+Semantic Attention Switches,Method Call,Conditional Statement,-0.43646742722357956
+Semantic Attention Switches,Method Call,Parameter,-0.19937110430034527
+Semantic Attention Switches,Method Call,Variable Declaration,-0.43570270083247525
+Semantic Attention Switches,Method Call,Argument,0.35612330562412425
+Semantic Attention Switches,Method Call,Loop,-0.0038924077997713087
+Semantic Attention Switches,Method Call,Method Call,1.0
+Semantic Attention Switches,Method Call,Conditional Block,0.10951241294470919
+Semantic Attention Switches,Conditional Block,Function/Method Declaration,-0.1509763334018981
+Semantic Attention Switches,Conditional Block,Conditional Statement,0.1505293022894174
+Semantic Attention Switches,Conditional Block,Parameter,0.08828464609513408
+Semantic Attention Switches,Conditional Block,Variable Declaration,0.17284221949483097
+Semantic Attention Switches,Conditional Block,Argument,0.40078307447491796
+Semantic Attention Switches,Conditional Block,Loop,-0.10220699892293426
+Semantic Attention Switches,Conditional Block,Method Call,0.10951241294470919
+Semantic Attention Switches,Conditional Block,Conditional Block,1.0

@@ -1,0 +1,10 @@
+Variable,Level,N,Missing,Percent,Mean,SD,Median,Min,Max,Note
+Participants,All participants,27,0,100,,,,,,Exact final-cohort participant IDs.
+Gender,Female,8,0,29.6296296296296,,,,,,Denominator: all 27 participants.
+Gender,Male,19,0,70.3703703703704,,,,,,Denominator: all 27 participants.
+Education,Undergraduate,12,0,44.4444444444444,,,,,,"Denominator: all 27 participants. Source responses: Sophomore, Junior, Senior."
+Education,Graduate,10,0,37.037037037037,,,,,,Denominator: all 27 participants. Source response: Grad.
+Education,Unverified G/G1/G2,5,0,18.5185185185185,,,,,,"Denominator: all 27 participants. G, G1 and G2 are not classified without a verified codebook."
+Programming experience (years),Summary,27,0,,6.14814814814815,3.23090489472322,5,1,14,Source column Years Coding.
+Java Experience (source units unverified),Summary,27,0,,2.53703703703704,1.39315583869257,2.5,1,5,Numeric source variable; no codebook confirming years was found.
+Java experience in years,Unavailable,0,27,,,,,,,Years cannot be verified from the source column label; raw numeric Java Experience is reported separately.
